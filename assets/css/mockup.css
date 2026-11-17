@@ -1,0 +1,41 @@
+/*
+ * Small additions the copy needs because the real site does these things with
+ * React libraries that aren't included here. Keep design changes in
+ * changes.css instead.
+ */
+
+/* Closed accordion answers and inactive tab panels stay out of the way. */
+[hidden] {
+  display: none !important;
+}
+
+/* Carousels move with a transform set by site.js; animate it like Embla. */
+[aria-roledescription="carousel"] [data-carousel-track] {
+  transition: transform 0.45s cubic-bezier(0.25, 1, 0.5, 1);
+  will-change: transform;
+}
+[aria-roledescription="carousel"] [data-carousel-track].is-dragging {
+  transition: none;
+}
+
+/* Toasts slide in from the top on phones and from the bottom on wider screens, then fade away. */
+[data-toast][data-state="closed"] {
+  animation: nh-toast-out 0.2s ease-in forwards;
+}
+@keyframes nh-toast-out {
+  to {
+    opacity: 0;
+    transform: translateX(100%);
+  }
+}
+
+/* Pop-ups (menus, dialogs) fade out before they are removed. */
+[data-nh-closing] {
+  pointer-events: none;
+}
+
+/* While a dialog is open the page behind it doesn't scroll. */
+html.nh-scroll-locked,
+html.nh-scroll-locked body {
+  overflow: hidden;
+}

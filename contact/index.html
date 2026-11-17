@@ -1,0 +1,281 @@
+<!doctype html>
+<html lang="en" data-root="../">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes, viewport-fit=cover"
+    />
+    <title>Contact Us | NeighbrHub</title>
+    <meta
+      name="description"
+      content="Get in touch with the NeighbrHub team. We're here to help with questions, feedback, and support."
+    />
+    <!-- A copy of neighbrhub.com for trying out design changes: keep it out of search engines. -->
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="theme-color" content="#f97316" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#1a1a2e" media="(prefers-color-scheme: dark)" />
+    <link rel="icon" href="../favicon.ico" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&amp;display=swap"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700;12..96,800&amp;display=swap"
+    />
+    <link rel="stylesheet" href="../assets/css/neighbrhub.css" />
+    <link rel="stylesheet" href="../assets/css/mockup.css" />
+    <link rel="stylesheet" href="../assets/css/changes.css" />
+    <script src="../assets/js/theme.js"></script>
+    <script src="../assets/js/layout.js"></script>
+    <script src="../assets/js/site.js" defer></script>
+    <script src="../assets/js/pages/contact.js" defer></script>
+  </head>
+  <body data-page="contact">
+    <div id="root">
+      <div class="min-h-screen bg-background">
+        <site-header active="none"></site-header>
+        <section class="relative flex items-center justify-center min-h-[220px] md:min-h-[260px] py-10 md:py-12">
+          <div class="absolute inset-0">
+            <picture
+              ><img
+                alt="Neighbors working together"
+                class="w-full h-full object-cover object-[50%_30%]"
+                decoding="async"
+                fetchpriority="high"
+                height="640"
+                loading="eager"
+                src="../assets/img/hero-teamwork.jpg"
+                width="1920"
+            /></picture>
+            <div class="absolute inset-0 bg-scrim/55"></div>
+          </div>
+          <div class="relative z-10 text-center px-4 max-w-4xl mx-auto w-full">
+            <div>
+              <h1 class="font-bold text-on-media leading-[1.08] text-2xl md:text-3xl lg:text-4xl mb-3">Contact Us</h1>
+              <div class="text-on-media/80 max-w-2xl leading-relaxed mx-auto text-sm md:text-base mb-0">
+                <p>We're here to help and answer any questions</p>
+              </div>
+            </div>
+          </div>
+        </section>
+        <main class="w-full px-4 sm:px-6 lg:px-10 xl:px-12 py-6">
+          <div class="grid md:grid-cols-2 gap-6">
+            <div class="rounded-xl border bg-card text-card-foreground shadow-sm hover:shadow-md transition-shadow">
+              <div class="flex flex-col space-y-1.5 p-6">
+                <h3 class="font-semibold tracking-tight text-2xl">Send us a message</h3>
+                <p class="text-muted-foreground text-sm">Have a question or feedback? We'd love to hear from you.</p>
+              </div>
+              <div class="p-6 pt-0">
+                <form class="space-y-4">
+                  <div class="space-y-2">
+                    <label
+                      class="text-sm font-medium leading-none peer-disabled:cursor-not-allowed peer-disabled:opacity-70"
+                      for="name"
+                      >Name</label
+                    ><input
+                      class="flex h-10 w-full rounded-md border border-input bg-background px-3 py-2 text-base ring-offset-background file:border-0 file:bg-transparent file:text-sm file:font-medium file:text-foreground placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50 md:text-sm"
+                      id="name"
+                      placeholder="Your name"
+                      type="text"
+                      value=""
+                    />
+                  </div>
+                  <div class="space-y-2">
+                    <label
+                      class="text-sm font-medium leading-none peer-disabled:cursor-not-allowed peer-disabled:opacity-70"
+                      for="email"
+                      >Email</label
+                    ><input
+                      class="flex h-10 w-full rounded-md border border-input bg-background px-3 py-2 text-base ring-offset-background file:border-0 file:bg-transparent file:text-sm file:font-medium file:text-foreground placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50 md:text-sm"
+                      id="email"
+                      placeholder="your@email.com"
+                      type="email"
+                      value=""
+                    />
+                  </div>
+                  <div class="space-y-2">
+                    <label
+                      class="text-sm font-medium leading-none peer-disabled:cursor-not-allowed peer-disabled:opacity-70"
+                      for="subject"
+                      >Subject</label
+                    ><input
+                      class="flex h-10 w-full rounded-md border border-input bg-background px-3 py-2 text-base ring-offset-background file:border-0 file:bg-transparent file:text-sm file:font-medium file:text-foreground placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50 md:text-sm"
+                      id="subject"
+                      placeholder="What's this about?"
+                      type="text"
+                      value=""
+                    />
+                  </div>
+                  <div class="space-y-2">
+                    <label
+                      class="text-sm font-medium leading-none peer-disabled:cursor-not-allowed peer-disabled:opacity-70"
+                      for="message"
+                      >Message</label
+                    ><textarea
+                      class="flex min-h-[80px] w-full rounded-md border border-input bg-background px-3 py-2 text-sm ring-offset-background placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50"
+                      id="message"
+                      placeholder="Tell us more..."
+                      rows="6"
+                    ></textarea>
+                  </div>
+                  <button
+                    class="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-xl text-sm font-medium ring-offset-background transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 active:scale-[0.97] bg-primary text-primary-foreground hover:bg-primary/90 h-10 px-4 py-2 w-full"
+                    type="submit"
+                  >
+                    Send Message
+                  </button>
+                </form>
+              </div>
+            </div>
+            <div class="space-y-4">
+              <div class="rounded-xl border bg-card text-card-foreground shadow-sm hover:shadow-md transition-shadow">
+                <div class="flex flex-col space-y-1.5 p-6">
+                  <h3 class="font-semibold tracking-tight text-xl">Get in Touch</h3>
+                </div>
+                <div class="p-6 pt-0 space-y-4">
+                  <div class="flex items-start gap-3">
+                    <svg
+                      class="lucide lucide-mail h-5 w-5 text-primary mt-0.5 flex-shrink-0"
+                      fill="none"
+                      height="24"
+                      stroke="currentColor"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="2"
+                      viewbox="0 0 24 24"
+                      width="24"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <rect height="16" rx="2" width="20" x="2" y="4"></rect>
+                      <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                    </svg>
+                    <div>
+                      <p class="font-semibold text-sm">Email</p>
+                      <a class="text-sm text-muted-foreground hover:text-primary" href="mailto:support@neighbrhub.com"
+                        >support@neighbrhub.com</a
+                      >
+                    </div>
+                  </div>
+                  <div class="flex items-start gap-3">
+                    <svg
+                      class="lucide lucide-phone h-5 w-5 text-primary mt-0.5 flex-shrink-0"
+                      fill="none"
+                      height="24"
+                      stroke="currentColor"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="2"
+                      viewbox="0 0 24 24"
+                      width="24"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path
+                        d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"
+                      ></path>
+                    </svg>
+                    <div>
+                      <p class="font-semibold text-sm">Phone</p>
+                      <a class="text-sm text-muted-foreground hover:text-primary" href="tel:1-855-6344427"
+                        >1-855-NEIGHBR</a
+                      >
+                    </div>
+                  </div>
+                  <div class="flex items-start gap-3">
+                    <svg
+                      class="lucide lucide-map-pin h-5 w-5 text-primary mt-0.5 flex-shrink-0"
+                      fill="none"
+                      height="24"
+                      stroke="currentColor"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="2"
+                      viewbox="0 0 24 24"
+                      width="24"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path
+                        d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"
+                      ></path>
+                      <circle cx="12" cy="10" r="3"></circle>
+                    </svg>
+                    <div>
+                      <p class="font-semibold text-sm">Address</p>
+                      <p class="text-sm text-muted-foreground">PO BOX 9144<br />Naperville, IL 60567 USA</p>
+                    </div>
+                  </div>
+                  <div class="flex items-start gap-3">
+                    <svg
+                      class="lucide lucide-clock h-5 w-5 text-primary mt-0.5 flex-shrink-0"
+                      fill="none"
+                      height="24"
+                      stroke="currentColor"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="2"
+                      viewbox="0 0 24 24"
+                      width="24"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <circle cx="12" cy="12" r="10"></circle>
+                      <polyline points="12 6 12 12 16 14"></polyline>
+                    </svg>
+                    <div>
+                      <p class="font-semibold text-sm mb-2">Support Hours</p>
+                      <div class="space-y-1.5 text-xs">
+                        <div class="flex justify-between gap-4">
+                          <span class="text-muted-foreground">Mon - Fri</span
+                          ><span class="font-medium">9:00 AM - 6:00 PM CST</span>
+                        </div>
+                        <div class="flex justify-between gap-4">
+                          <span class="text-muted-foreground">Saturday</span
+                          ><span class="font-medium">10:00 AM - 4:00 PM CST</span>
+                        </div>
+                        <div class="flex justify-between gap-4">
+                          <span class="text-muted-foreground">Sunday</span><span class="font-medium">Closed</span>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="rounded-xl border bg-card text-card-foreground shadow-sm hover:shadow-md transition-shadow">
+                <div class="flex flex-col space-y-1.5 p-6">
+                  <h3 class="font-semibold tracking-tight text-xl">Common Topics</h3>
+                </div>
+                <div class="p-6 pt-0">
+                  <ul class="space-y-2 text-sm">
+                    <li class="flex items-center gap-2">
+                      <span class="w-1.5 h-1.5 rounded-full bg-primary flex-shrink-0"></span
+                      ><span>Account and billing questions</span>
+                    </li>
+                    <li class="flex items-center gap-2">
+                      <span class="w-1.5 h-1.5 rounded-full bg-primary flex-shrink-0"></span
+                      ><span>Technical support</span>
+                    </li>
+                    <li class="flex items-center gap-2">
+                      <span class="w-1.5 h-1.5 rounded-full bg-primary flex-shrink-0"></span
+                      ><span>Service provider inquiries</span>
+                    </li>
+                    <li class="flex items-center gap-2">
+                      <span class="w-1.5 h-1.5 rounded-full bg-primary flex-shrink-0"></span
+                      ><span>Partnership opportunities</span>
+                    </li>
+                    <li class="flex items-center gap-2">
+                      <span class="w-1.5 h-1.5 rounded-full bg-primary flex-shrink-0"></span
+                      ><span>Safety and trust concerns</span>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </main>
+        <site-footer></site-footer>
+      </div>
+    </div>
+  </body>
+</html>

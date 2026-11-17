@@ -1,0 +1,2038 @@
+<!doctype html>
+<html lang="en" data-root="../">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes, viewport-fit=cover"
+    />
+    <title>Sign In or Sign Up | NeighbrHub</title>
+    <meta
+      name="description"
+      content="Join NeighbrHub to connect with your neighborhood. Sign in or create an account to get started."
+    />
+    <!-- A copy of neighbrhub.com for trying out design changes: keep it out of search engines. -->
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="theme-color" content="#f97316" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#1a1a2e" media="(prefers-color-scheme: dark)" />
+    <link rel="icon" href="../favicon.ico" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&amp;display=swap"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700;12..96,800&amp;display=swap"
+    />
+    <link rel="stylesheet" href="../assets/css/neighbrhub.css" />
+    <link rel="stylesheet" href="../assets/css/mockup.css" />
+    <link rel="stylesheet" href="../assets/css/changes.css" />
+    <script src="../assets/js/theme.js"></script>
+    <script src="../assets/js/layout.js"></script>
+    <script src="../assets/js/site.js" defer></script>
+    <script src="../assets/js/pages/auth.js" defer></script>
+  </head>
+  <body data-page="auth" data-chat="desktop">
+    <div id="root">
+      <site-header active="none"></site-header>
+      <div
+        class="consent-safe min-h-screen bg-background pb-[calc(7rem+env(safe-area-inset-bottom))] md:pb-8"
+        data-auth-view="signin"
+        role="main"
+      >
+        <h1 class="sr-only">Sign in or create your NeighbrHub account</h1>
+        <div class="w-full">
+          <div class="grid grid-cols-1 lg:grid-cols-2 lg:min-h-[calc(100vh-4rem)]">
+            <aside
+              class="relative flex flex-col justify-between overflow-hidden min-h-[120px] sm:min-h-[160px] lg:min-h-full p-6 sm:p-8 lg:p-14"
+            >
+              <img
+                alt="Neighbors on a sunlit residential street"
+                class="absolute inset-0 h-full w-full object-cover object-[50%_28%]"
+                decoding="async"
+                height="1536"
+                loading="eager"
+                src="../assets/img/hero-auth-neighborhood.jpg"
+                width="1024"
+              />
+              <div class="absolute inset-0 bg-primary/30 mix-blend-multiply"></div>
+              <div class="absolute inset-0 bg-gradient-to-b from-scrim/65 via-scrim/35 to-scrim/80"></div>
+              <div class="absolute inset-0 bg-gradient-to-r from-scrim/45 via-transparent to-transparent"></div>
+              <div class="relative z-10 hidden lg:block max-w-md py-10">
+                <p class="mb-6 text-[11px] font-bold uppercase tracking-[0.2em] text-on-media/80">
+                  Picking up where you left off
+                </p>
+                <ul class="space-y-5">
+                  <li class="flex items-center gap-4">
+                    <span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-on-media/90"
+                      ><svg
+                        class="lucide lucide-check h-3.5 w-3.5 text-scrim"
+                        fill="none"
+                        height="24"
+                        stroke="currentColor"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        stroke-width="4"
+                        viewbox="0 0 24 24"
+                        width="24"
+                        xmlns="http://www.w3.org/2000/svg"
+                      >
+                        <path d="M20 6 9 17l-5-5"></path></svg></span
+                    ><span class="text-base lg:text-lg font-medium text-on-media"
+                      >Your saved jobs &amp; applications</span
+                    >
+                  </li>
+                  <li class="flex items-center gap-4">
+                    <span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-on-media/90"
+                      ><svg
+                        class="lucide lucide-check h-3.5 w-3.5 text-scrim"
+                        fill="none"
+                        height="24"
+                        stroke="currentColor"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        stroke-width="4"
+                        viewbox="0 0 24 24"
+                        width="24"
+                        xmlns="http://www.w3.org/2000/svg"
+                      >
+                        <path d="M20 6 9 17l-5-5"></path></svg></span
+                    ><span class="text-base lg:text-lg font-medium text-on-media">Active rentals &amp; bookings</span>
+                  </li>
+                  <li class="flex items-center gap-4">
+                    <span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-on-media/90"
+                      ><svg
+                        class="lucide lucide-check h-3.5 w-3.5 text-scrim"
+                        fill="none"
+                        height="24"
+                        stroke="currentColor"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        stroke-width="4"
+                        viewbox="0 0 24 24"
+                        width="24"
+                        xmlns="http://www.w3.org/2000/svg"
+                      >
+                        <path d="M20 6 9 17l-5-5"></path></svg></span
+                    ><span class="text-base lg:text-lg font-medium text-on-media">Messages with neighbors</span>
+                  </li>
+                  <li class="flex items-center gap-4">
+                    <span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-on-media/90"
+                      ><svg
+                        class="lucide lucide-check h-3.5 w-3.5 text-scrim"
+                        fill="none"
+                        height="24"
+                        stroke="currentColor"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        stroke-width="4"
+                        viewbox="0 0 24 24"
+                        width="24"
+                        xmlns="http://www.w3.org/2000/svg"
+                      >
+                        <path d="M20 6 9 17l-5-5"></path></svg></span
+                    ><span class="text-base lg:text-lg font-medium text-on-media">Earnings, credits &amp; payouts</span>
+                  </li>
+                </ul>
+              </div>
+              <p class="relative z-10 hidden lg:block text-sm text-on-media/80">
+                Need help signing in?
+                <a
+                  class="border-b border-on-media/40 text-on-media transition-colors hover:border-on-media"
+                  href="mailto:support@neighbrhub.com"
+                  >support@neighbrhub.com</a
+                >
+              </p>
+            </aside>
+            <div class="flex flex-col items-center justify-center px-4 py-6 sm:px-6 lg:items-center lg:px-10 lg:py-12">
+              <div
+                class="rounded-xl bg-card text-card-foreground hover:shadow-md transition-shadow w-full max-w-lg border-0 shadow-none lg:border lg:shadow-sm"
+              >
+                <div class="flex flex-col space-y-1.5 p-6">
+                  <h3 class="tracking-tight text-2xl font-bold">Welcome back</h3>
+                  <p class="text-sm text-muted-foreground">Sign in to pick up where you left off.</p>
+                </div>
+                <div class="p-6 pt-0">
+                  <div class="w-full" data-orientation="horizontal" dir="ltr">
+                    <div
+                      aria-orientation="horizontal"
+                      class="items-center justify-center rounded-lg bg-background border-2 border-primary/20 shadow-lg p-1.5 text-muted-foreground grid w-full grid-cols-2 h-12"
+                      data-orientation="horizontal"
+                      role="tablist"
+                      style="outline: none"
+                      tabindex="0"
+                    >
+                      <button
+                        aria-controls="radix-_r_25_-content-signin"
+                        aria-selected="true"
+                        class="inline-flex items-center justify-center whitespace-nowrap rounded-md px-3 py-1.5 text-sm font-medium ring-offset-background transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 data-[state=active]:bg-primary data-[state=active]:text-primary-foreground data-[state=active]:shadow-md h-10"
+                        data-auth-tab="signin"
+                        data-no-auto=""
+                        data-orientation="horizontal"
+                        data-radix-collection-item=""
+                        data-state="active"
+                        id="radix-_r_25_-trigger-signin"
+                        role="tab"
+                        tabindex="0"
+                        type="button"
+                      >
+                        Sign In</button
+                      ><button
+                        aria-controls="radix-_r_25_-content-signup"
+                        aria-selected="false"
+                        class="inline-flex items-center justify-center whitespace-nowrap rounded-md px-3 py-1.5 text-sm font-medium ring-offset-background transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 data-[state=active]:bg-primary data-[state=active]:text-primary-foreground data-[state=active]:shadow-md h-10"
+                        data-auth-tab="signup"
+                        data-no-auto=""
+                        data-orientation="horizontal"
+                        data-radix-collection-item=""
+                        data-state="inactive"
+                        id="radix-_r_25_-trigger-signup"
+                        role="tab"
+                        tabindex="-1"
+                        type="button"
+                      >
+                        Sign Up
+                      </button>
+                    </div>
+                    <div
+                      aria-labelledby="radix-_r_25_-trigger-signin"
+                      class="mt-2 ring-offset-background focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2"
+                      data-orientation="horizontal"
+                      data-state="active"
+                      id="radix-_r_25_-content-signin"
+                      role="tabpanel"
+                      style=""
+                      tabindex="0"
+                    >
+                      <form class="space-y-4">
+                        <div class="space-y-2">
+                          <label
+                            class="text-sm font-medium leading-none peer-disabled:cursor-not-allowed peer-disabled:opacity-70"
+                            for="signin-email"
+                            >Email</label
+                          ><input
+                            class="flex h-10 w-full rounded-md border border-input bg-background px-3 py-2 text-base ring-offset-background file:border-0 file:bg-transparent file:text-sm file:font-medium file:text-foreground placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50 md:text-sm"
+                            id="signin-email"
+                            placeholder="you@example.com"
+                            required=""
+                            type="email"
+                            value=""
+                          />
+                        </div>
+                        <div class="space-y-2">
+                          <div class="flex items-center justify-between">
+                            <label
+                              class="text-sm font-medium leading-none peer-disabled:cursor-not-allowed peer-disabled:opacity-70"
+                              for="signin-password"
+                              >Password</label
+                            ><button class="text-sm text-primary hover:underline" type="button">
+                              Forgot password?
+                            </button>
+                          </div>
+                          <div class="relative">
+                            <input
+                              class="flex h-10 w-full rounded-md border border-input bg-background px-3 py-2 text-base ring-offset-background file:border-0 file:bg-transparent file:text-sm file:font-medium file:text-foreground placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50 md:text-sm pr-10"
+                              id="signin-password"
+                              placeholder="••••••••"
+                              required=""
+                              type="password"
+                              value=""
+                            /><button
+                              aria-label="Show password"
+                              class="absolute right-1 top-1/2 -translate-y-1/2 inline-flex h-9 w-9 items-center justify-center rounded-md text-muted-foreground hover:text-foreground transition-colors"
+                              tabindex="-1"
+                              type="button"
+                            >
+                              <svg
+                                class="lucide lucide-eye h-4 w-4"
+                                fill="none"
+                                height="24"
+                                stroke="currentColor"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                                stroke-width="2"
+                                viewbox="0 0 24 24"
+                                width="24"
+                                xmlns="http://www.w3.org/2000/svg"
+                              >
+                                <path
+                                  d="M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0"
+                                ></path>
+                                <circle cx="12" cy="12" r="3"></circle>
+                              </svg>
+                            </button>
+                          </div>
+                        </div>
+                        <button
+                          class="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-xl text-sm font-medium ring-offset-background transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 active:scale-[0.97] bg-primary text-primary-foreground hover:bg-primary/90 h-10 px-4 py-2 w-full"
+                          type="submit"
+                        >
+                          Sign In
+                        </button>
+                        <div class="relative">
+                          <div class="absolute inset-0 flex items-center"><span class="w-full border-t"></span></div>
+                          <div class="relative flex justify-center text-xs uppercase">
+                            <span class="bg-card px-2 text-muted-foreground">or</span>
+                          </div>
+                        </div>
+                        <button
+                          class="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-xl text-sm font-medium ring-offset-background transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 active:scale-[0.97] border border-input bg-background hover:bg-accent hover:text-accent-foreground h-10 px-4 py-2 w-full"
+                          type="button"
+                        >
+                          <svg
+                            class="lucide lucide-mail mr-2 h-4 w-4"
+                            fill="none"
+                            height="24"
+                            stroke="currentColor"
+                            stroke-linecap="round"
+                            stroke-linejoin="round"
+                            stroke-width="2"
+                            viewbox="0 0 24 24"
+                            width="24"
+                            xmlns="http://www.w3.org/2000/svg"
+                          >
+                            <rect height="16" rx="2" width="20" x="2" y="4"></rect>
+                            <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path></svg
+                          >Email me a sign-in link
+                        </button>
+                        <p class="text-[11px] text-center text-muted-foreground">
+                          No password? We'll email you a one-tap sign-in link.
+                        </p>
+                        <p class="text-xs text-center text-muted-foreground">
+                          Didn't get a confirmation email when you signed up?
+                          <button class="text-primary hover:underline" type="button">Resend it here</button>. Check your
+                          spam folder too.
+                        </p>
+                      </form>
+                    </div>
+                    <div
+                      aria-labelledby="radix-_r_25_-trigger-signup"
+                      class="mt-2 ring-offset-background focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2"
+                      data-orientation="horizontal"
+                      data-state="inactive"
+                      hidden=""
+                      id="radix-_r_25_-content-signup"
+                      role="tabpanel"
+                      tabindex="0"
+                    ></div>
+                  </div>
+                </div>
+              </div>
+              <div class="w-full max-w-lg lg:hidden mt-6 px-1">
+                <ul class="space-y-2">
+                  <li class="flex items-center gap-2 text-sm text-muted-foreground">
+                    <svg
+                      class="lucide lucide-check h-4 w-4 shrink-0 text-primary"
+                      fill="none"
+                      height="24"
+                      stroke="currentColor"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="3"
+                      viewbox="0 0 24 24"
+                      width="24"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path d="M20 6 9 17l-5-5"></path></svg
+                    ><span>Your saved jobs &amp; applications</span>
+                  </li>
+                  <li class="flex items-center gap-2 text-sm text-muted-foreground">
+                    <svg
+                      class="lucide lucide-check h-4 w-4 shrink-0 text-primary"
+                      fill="none"
+                      height="24"
+                      stroke="currentColor"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="3"
+                      viewbox="0 0 24 24"
+                      width="24"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path d="M20 6 9 17l-5-5"></path></svg
+                    ><span>Active rentals &amp; bookings</span>
+                  </li>
+                  <li class="flex items-center gap-2 text-sm text-muted-foreground">
+                    <svg
+                      class="lucide lucide-check h-4 w-4 shrink-0 text-primary"
+                      fill="none"
+                      height="24"
+                      stroke="currentColor"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="3"
+                      viewbox="0 0 24 24"
+                      width="24"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path d="M20 6 9 17l-5-5"></path></svg
+                    ><span>Messages with neighbors</span>
+                  </li>
+                  <li class="flex items-center gap-2 text-sm text-muted-foreground">
+                    <svg
+                      class="lucide lucide-check h-4 w-4 shrink-0 text-primary"
+                      fill="none"
+                      height="24"
+                      stroke="currentColor"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="3"
+                      viewbox="0 0 24 24"
+                      width="24"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path d="M20 6 9 17l-5-5"></path></svg
+                    ><span>Earnings, credits &amp; payouts</span>
+                  </li>
+                </ul>
+                <p class="mt-4 text-sm text-muted-foreground">
+                  Need help signing in?
+                  <a class="underline text-foreground" href="mailto:support@neighbrhub.com">support@neighbrhub.com</a>
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div
+        class="consent-safe min-h-screen bg-background pb-[calc(7rem+env(safe-area-inset-bottom))] md:pb-8"
+        data-auth-view="signup"
+        hidden=""
+        role="main"
+      >
+        <h1 class="sr-only">Sign in or create your NeighbrHub account</h1>
+        <div class="w-full">
+          <div class="grid grid-cols-1 lg:grid-cols-2 lg:min-h-[calc(100vh-4rem)]">
+            <aside
+              class="relative flex flex-col justify-between overflow-hidden min-h-[120px] sm:min-h-[160px] lg:min-h-full p-6 sm:p-8 lg:p-14"
+            >
+              <img
+                alt="Neighbors on a sunlit residential street"
+                class="absolute inset-0 h-full w-full object-cover object-[50%_28%]"
+                decoding="async"
+                height="1536"
+                loading="eager"
+                src="../assets/img/hero-auth-neighborhood.jpg"
+                width="1024"
+              />
+              <div class="absolute inset-0 bg-primary/30 mix-blend-multiply"></div>
+              <div class="absolute inset-0 bg-gradient-to-b from-scrim/65 via-scrim/35 to-scrim/80"></div>
+              <div class="absolute inset-0 bg-gradient-to-r from-scrim/45 via-transparent to-transparent"></div>
+              <div class="relative z-10 hidden lg:block max-w-md py-10">
+                <p class="mb-6 text-[11px] font-bold uppercase tracking-[0.2em] text-on-media/80">
+                  Why join NeighbrHub
+                </p>
+                <ul class="space-y-5">
+                  <li class="flex items-center gap-4">
+                    <span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-on-media/90"
+                      ><svg
+                        class="lucide lucide-check h-3.5 w-3.5 text-scrim"
+                        fill="none"
+                        height="24"
+                        stroke="currentColor"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        stroke-width="4"
+                        viewbox="0 0 24 24"
+                        width="24"
+                        xmlns="http://www.w3.org/2000/svg"
+                      >
+                        <path d="M20 6 9 17l-5-5"></path></svg></span
+                    ><span class="text-base lg:text-lg font-medium text-on-media">$10 launch credit on signup</span>
+                  </li>
+                  <li class="flex items-center gap-4">
+                    <span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-on-media/90"
+                      ><svg
+                        class="lucide lucide-check h-3.5 w-3.5 text-scrim"
+                        fill="none"
+                        height="24"
+                        stroke="currentColor"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        stroke-width="4"
+                        viewbox="0 0 24 24"
+                        width="24"
+                        xmlns="http://www.w3.org/2000/svg"
+                      >
+                        <path d="M20 6 9 17l-5-5"></path></svg></span
+                    ><span class="text-base lg:text-lg font-medium text-on-media">Verified, safe community (14+)</span>
+                  </li>
+                  <li class="flex items-center gap-4">
+                    <span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-on-media/90"
+                      ><svg
+                        class="lucide lucide-check h-3.5 w-3.5 text-scrim"
+                        fill="none"
+                        height="24"
+                        stroke="currentColor"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        stroke-width="4"
+                        viewbox="0 0 24 24"
+                        width="24"
+                        xmlns="http://www.w3.org/2000/svg"
+                      >
+                        <path d="M20 6 9 17l-5-5"></path></svg></span
+                    ><span class="text-base lg:text-lg font-medium text-on-media"
+                      >Local jobs, rentals &amp; volunteering</span
+                    >
+                  </li>
+                  <li class="flex items-center gap-4">
+                    <span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-on-media/90"
+                      ><svg
+                        class="lucide lucide-check h-3.5 w-3.5 text-scrim"
+                        fill="none"
+                        height="24"
+                        stroke="currentColor"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        stroke-width="4"
+                        viewbox="0 0 24 24"
+                        width="24"
+                        xmlns="http://www.w3.org/2000/svg"
+                      >
+                        <path d="M20 6 9 17l-5-5"></path></svg></span
+                    ><span class="text-base lg:text-lg font-medium text-on-media">Stripe-secured payouts</span>
+                  </li>
+                </ul>
+                <p class="mt-8 text-sm text-on-media/80">
+                  Trusted by neighbors in <span class="font-bold text-on-media">Naperville · Aurora · Plainfield</span>
+                </p>
+              </div>
+              <p class="relative z-10 hidden lg:block text-sm text-on-media/80">
+                Need help signing in?
+                <a
+                  class="border-b border-on-media/40 text-on-media transition-colors hover:border-on-media"
+                  href="mailto:support@neighbrhub.com"
+                  >support@neighbrhub.com</a
+                >
+              </p>
+            </aside>
+            <div class="flex flex-col items-center justify-center px-4 py-6 sm:px-6 lg:items-center lg:px-10 lg:py-12">
+              <div
+                class="rounded-xl bg-card text-card-foreground hover:shadow-md transition-shadow w-full max-w-lg border-0 shadow-none lg:border lg:shadow-sm"
+              >
+                <div class="flex flex-col space-y-1.5 p-6">
+                  <h3 class="tracking-tight text-2xl font-bold">Create your account</h3>
+                  <p class="text-sm text-muted-foreground">Join your neighborhood in a couple of minutes.</p>
+                  <div class="mt-3">
+                    <div
+                      class="relative overflow-hidden rounded-xl bg-gradient-to-r from-amber-700 via-orange-700 to-red-700 dark:from-amber-800 dark:via-orange-800 dark:to-red-900 p-4 text-on-media text-center space-y-2"
+                    >
+                      <div
+                        class="absolute inset-0 bg-[radial-gradient(circle_at_20%_50%,rgba(255,255,255,0.15),transparent_60%)]"
+                      ></div>
+                      <div class="relative flex items-center justify-center gap-2">
+                        <svg
+                          class="lucide lucide-zap w-5 h-5 fill-current"
+                          fill="none"
+                          height="24"
+                          stroke="currentColor"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                          stroke-width="2"
+                          viewbox="0 0 24 24"
+                          width="24"
+                          xmlns="http://www.w3.org/2000/svg"
+                        >
+                          <path
+                            d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z"
+                          ></path></svg
+                        ><span class="font-extrabold text-xl tracking-tight">$10 OFF Your First Job!</span
+                        ><svg
+                          class="lucide lucide-zap w-5 h-5 fill-current"
+                          fill="none"
+                          height="24"
+                          stroke="currentColor"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                          stroke-width="2"
+                          viewbox="0 0 24 24"
+                          width="24"
+                          xmlns="http://www.w3.org/2000/svg"
+                        >
+                          <path
+                            d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z"
+                          ></path>
+                        </svg>
+                      </div>
+                      <p class="relative text-sm text-on-media/90">
+                        Sign up today and get $10 credit applied automatically to your first posted or completed job.
+                      </p>
+                    </div>
+                  </div>
+                </div>
+                <div class="p-6 pt-0">
+                  <div class="w-full" data-orientation="horizontal" dir="ltr">
+                    <div
+                      aria-orientation="horizontal"
+                      class="items-center justify-center rounded-lg bg-background border-2 border-primary/20 shadow-lg p-1.5 text-muted-foreground grid w-full grid-cols-2 h-12"
+                      data-orientation="horizontal"
+                      role="tablist"
+                      style="outline: none"
+                      tabindex="0"
+                    >
+                      <button
+                        aria-controls="radix-_r_25_-content-signin"
+                        aria-selected="false"
+                        class="inline-flex items-center justify-center whitespace-nowrap rounded-md px-3 py-1.5 text-sm font-medium ring-offset-background transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 data-[state=active]:bg-primary data-[state=active]:text-primary-foreground data-[state=active]:shadow-md h-10"
+                        data-auth-tab="signin"
+                        data-no-auto=""
+                        data-orientation="horizontal"
+                        data-radix-collection-item=""
+                        data-state="inactive"
+                        id="radix-_r_25_-trigger-signin"
+                        role="tab"
+                        tabindex="-1"
+                        type="button"
+                      >
+                        Sign In</button
+                      ><button
+                        aria-controls="radix-_r_25_-content-signup"
+                        aria-selected="true"
+                        class="inline-flex items-center justify-center whitespace-nowrap rounded-md px-3 py-1.5 text-sm font-medium ring-offset-background transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 data-[state=active]:bg-primary data-[state=active]:text-primary-foreground data-[state=active]:shadow-md h-10"
+                        data-auth-tab="signup"
+                        data-no-auto=""
+                        data-orientation="horizontal"
+                        data-radix-collection-item=""
+                        data-state="active"
+                        id="radix-_r_25_-trigger-signup"
+                        role="tab"
+                        tabindex="0"
+                        type="button"
+                      >
+                        Sign Up
+                      </button>
+                    </div>
+                    <div
+                      aria-labelledby="radix-_r_25_-trigger-signin"
+                      class="mt-2 ring-offset-background focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2"
+                      data-orientation="horizontal"
+                      data-state="inactive"
+                      hidden=""
+                      id="radix-_r_25_-content-signin"
+                      role="tabpanel"
+                      tabindex="0"
+                    ></div>
+                    <div
+                      aria-labelledby="radix-_r_25_-trigger-signup"
+                      class="mt-2 ring-offset-background focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2"
+                      data-orientation="horizontal"
+                      data-state="active"
+                      id="radix-_r_25_-content-signup"
+                      role="tabpanel"
+                      style=""
+                      tabindex="0"
+                    >
+                      <div
+                        class="relative w-full rounded-lg border p-4 [&amp;&gt;svg~*]:pl-7 [&amp;&gt;svg+div]:translate-y-[-3px] [&amp;&gt;svg]:absolute [&amp;&gt;svg]:left-4 [&amp;&gt;svg]:top-4 [&amp;&gt;svg]:text-foreground bg-background text-foreground mb-4"
+                        data-testid="module-paused-notice"
+                        role="alert"
+                      >
+                        <svg
+                          aria-hidden="true"
+                          class="lucide lucide-circle-pause h-4 w-4"
+                          fill="none"
+                          height="24"
+                          stroke="currentColor"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                          stroke-width="2"
+                          viewbox="0 0 24 24"
+                          width="24"
+                          xmlns="http://www.w3.org/2000/svg"
+                        >
+                          <circle cx="12" cy="12" r="10"></circle>
+                          <line x1="10" x2="10" y1="15" y2="9"></line>
+                          <line x1="14" x2="14" y1="15" y2="9"></line>
+                        </svg>
+                        <h5 class="mb-1 font-medium leading-none tracking-tight">Paused for a refresh</h5>
+                        <div class="text-sm [&amp;_p]:leading-relaxed">
+                          Volunteer and organization signups are paused while we refresh them. You can still join to
+                          hire or earn.
+                        </div>
+                      </div>
+                      <form class="space-y-4">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                          <div class="space-y-2 md:col-span-2">
+                            <label
+                              class="text-sm font-medium leading-none peer-disabled:cursor-not-allowed peer-disabled:opacity-70"
+                              for="signup-name"
+                              >Full Legal Name <span class="text-destructive">*</span></label
+                            ><input
+                              class="flex h-10 w-full rounded-md border border-input bg-background px-3 py-2 text-base ring-offset-background file:border-0 file:bg-transparent file:text-sm file:font-medium file:text-foreground placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50 md:text-sm"
+                              id="signup-name"
+                              placeholder='e.g., "Cynthia Marie Serna" — include every name on your ID'
+                              required=""
+                              type="text"
+                              value=""
+                            />
+                            <p class="text-xs text-muted-foreground">
+                              Enter your name exactly as it appears on your legal ID, including middle name if
+                              applicable (e.g., John Michael Doe)
+                            </p>
+                          </div>
+                          <div class="space-y-2 md:col-span-2">
+                            <label
+                              class="text-sm font-medium leading-none peer-disabled:cursor-not-allowed peer-disabled:opacity-70"
+                              for="signup-dob"
+                              >Date of Birth <span class="text-destructive">*</span></label
+                            ><button
+                              aria-expanded="false"
+                              aria-haspopup="dialog"
+                              class="inline-flex items-center gap-2 whitespace-nowrap rounded-xl text-sm ring-offset-background transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 active:scale-[0.97] border border-input bg-background hover:bg-accent hover:text-accent-foreground h-10 px-4 py-2 w-full justify-start text-left font-normal text-muted-foreground"
+                              data-state="closed"
+                              id="signup-dob"
+                              type="button"
+                            >
+                              <svg
+                                class="lucide lucide-calendar mr-2 h-4 w-4"
+                                fill="none"
+                                height="24"
+                                stroke="currentColor"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                                stroke-width="2"
+                                viewbox="0 0 24 24"
+                                width="24"
+                                xmlns="http://www.w3.org/2000/svg"
+                              >
+                                <path d="M8 2v4"></path>
+                                <path d="M16 2v4"></path>
+                                <rect height="18" rx="2" width="18" x="3" y="4"></rect>
+                                <path d="M3 10h18"></path></svg
+                              ><span>Select your date of birth</span>
+                            </button>
+                            <p class="text-xs text-muted-foreground">
+                              Required to verify age and ensure compliance with child labor laws
+                            </p>
+                          </div>
+                          <div class="space-y-2">
+                            <label
+                              class="text-sm font-medium leading-none peer-disabled:cursor-not-allowed peer-disabled:opacity-70"
+                              for="signup-email"
+                              >Email <span class="text-destructive">*</span></label
+                            ><input
+                              class="flex h-10 w-full rounded-md border border-input bg-background px-3 py-2 text-base ring-offset-background file:border-0 file:bg-transparent file:text-sm file:font-medium file:text-foreground placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50 md:text-sm"
+                              id="signup-email"
+                              placeholder="you@example.com"
+                              required=""
+                              type="email"
+                              value=""
+                            />
+                          </div>
+                          <div class="space-y-2">
+                            <label
+                              class="text-sm font-medium leading-none peer-disabled:cursor-not-allowed peer-disabled:opacity-70"
+                              for="signup-phone"
+                              >Phone <span class="text-destructive">*</span></label
+                            ><input
+                              class="flex h-10 w-full rounded-md border border-input bg-background px-3 py-2 text-base ring-offset-background file:border-0 file:bg-transparent file:text-sm file:font-medium file:text-foreground placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50 md:text-sm"
+                              id="signup-phone"
+                              inputmode="numeric"
+                              placeholder="(555) 123-4567"
+                              required=""
+                              type="tel"
+                              value=""
+                            />
+                          </div>
+                          <div class="md:col-span-2 -mt-1">
+                            <p class="text-[11px] leading-relaxed text-muted-foreground">
+                              By providing your phone number, you agree to receive account, job, and transactional SMS
+                              from NeighbrHub (verification codes, booking confirmations, safety alerts, payment
+                              receipts, support replies). Msg frequency varies (typically &lt;10/month). Msg &amp; data
+                              rates may apply. Reply <span class="font-semibold">HELP</span> for help (<a
+                                class="text-primary hover:underline"
+                                href="mailto:support@neighbrhub.com"
+                                >support@neighbrhub.com</a
+                              >) or <span class="font-semibold">STOP</span> to cancel. Consent to transactional SMS is
+                              required to use NeighbrHub and is not a condition of purchase. See our
+                              <a
+                                class="text-primary hover:underline"
+                                href="../legal/index.html?tab=privacy"
+                                target="_blank"
+                                >Privacy Policy</a
+                              >
+                              and
+                              <a
+                                class="text-primary hover:underline"
+                                href="../legal/index.html?tab=terms"
+                                target="_blank"
+                                >Terms</a
+                              >.
+                            </p>
+                            <div class="mt-3 flex items-start gap-2">
+                              <button
+                                aria-checked="false"
+                                class="peer h-4 w-4 shrink-0 rounded-sm border border-primary ring-offset-background focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50 data-[state=checked]:bg-primary data-[state=checked]:text-primary-foreground mt-0.5"
+                                data-state="unchecked"
+                                id="signup-sms-promo"
+                                role="checkbox"
+                                type="button"
+                                value="on"
+                              ></button
+                              ><input
+                                aria-hidden="true"
+                                style="
+                                  position: absolute;
+                                  pointer-events: none;
+                                  opacity: 0;
+                                  margin: 0px;
+                                  transform: translateX(-100%);
+                                  width: 16px;
+                                  height: 16px;
+                                "
+                                tabindex="-1"
+                                type="checkbox"
+                                value="on"
+                              /><label
+                                class="peer-disabled:cursor-not-allowed peer-disabled:opacity-70 text-[11px] leading-relaxed text-muted-foreground font-normal cursor-pointer"
+                                for="signup-sms-promo"
+                                ><span class="font-semibold">Optional:</span> Send me occasional promotional SMS from
+                                NeighbrHub about new features, referral offers, and community launches. Msg frequency
+                                varies. Msg &amp; data rates may apply. Reply <span class="font-semibold">STOP</span> to
+                                cancel, <span class="font-semibold">HELP</span> for help. Consent is not a condition of
+                                purchase.</label
+                              >
+                            </div>
+                          </div>
+                        </div>
+                        <div class="space-y-2">
+                          <div class="space-y-3">
+                            <div class="space-y-2">
+                              <label
+                                class="text-sm font-medium leading-none peer-disabled:cursor-not-allowed peer-disabled:opacity-70"
+                                for="address_line_1"
+                                >Address <span class="text-destructive">*</span></label
+                              ><input
+                                autocomplete="off"
+                                class="flex h-10 w-full rounded-md border border-input bg-background px-3 py-2 text-base ring-offset-background file:border-0 file:bg-transparent file:text-sm file:font-medium file:text-foreground placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50 md:text-sm pac-target-input"
+                                id="address_line_1"
+                                placeholder="Start typing your address..."
+                                required=""
+                                value=""
+                              />
+                            </div>
+                          </div>
+                        </div>
+                        <div class="space-y-2">
+                          <label
+                            class="text-sm font-medium leading-none peer-disabled:cursor-not-allowed peer-disabled:opacity-70"
+                            >I want to <span class="text-destructive">*</span></label
+                          >
+                          <div
+                            aria-required="false"
+                            class="grid grid-cols-1 sm:grid-cols-3 gap-2"
+                            dir="ltr"
+                            role="radiogroup"
+                            style="outline: none"
+                            tabindex="0"
+                          >
+                            <div class="flex items-center space-x-2">
+                              <button
+                                aria-checked="false"
+                                class="aspect-square h-5 w-5 rounded-full border-2 border-primary bg-background text-primary shadow-sm ring-offset-background transition-all focus:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50 data-[state=checked]:border-primary data-[state=checked]:bg-primary"
+                                data-radix-collection-item=""
+                                data-state="unchecked"
+                                id="signup-role-provider"
+                                role="radio"
+                                tabindex="-1"
+                                type="button"
+                                value="provider"
+                              ></button
+                              ><input
+                                aria-hidden="true"
+                                style="
+                                  position: absolute;
+                                  pointer-events: none;
+                                  opacity: 0;
+                                  margin: 0px;
+                                  transform: translateX(-100%);
+                                  width: 20px;
+                                  height: 20px;
+                                "
+                                tabindex="-1"
+                                type="radio"
+                                value="provider"
+                              /><label
+                                class="text-sm leading-none peer-disabled:cursor-not-allowed peer-disabled:opacity-70 cursor-pointer font-normal"
+                                for="signup-role-provider"
+                                >Be a Service Provider</label
+                              >
+                            </div>
+                            <div class="flex items-center space-x-2">
+                              <button
+                                aria-checked="true"
+                                class="aspect-square h-5 w-5 rounded-full border-2 border-primary bg-background text-primary shadow-sm ring-offset-background transition-all focus:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50 data-[state=checked]:border-primary data-[state=checked]:bg-primary"
+                                data-radix-collection-item=""
+                                data-state="checked"
+                                id="signup-role-seeker"
+                                role="radio"
+                                tabindex="-1"
+                                type="button"
+                                value="seeker"
+                              >
+                                <span class="flex items-center justify-center" data-state="checked"
+                                  ><svg
+                                    class="lucide lucide-circle h-3 w-3 fill-primary-foreground text-primary-foreground"
+                                    fill="none"
+                                    height="24"
+                                    stroke="currentColor"
+                                    stroke-linecap="round"
+                                    stroke-linejoin="round"
+                                    stroke-width="2"
+                                    viewbox="0 0 24 24"
+                                    width="24"
+                                    xmlns="http://www.w3.org/2000/svg"
+                                  >
+                                    <circle cx="12" cy="12" r="10"></circle></svg
+                                ></span></button
+                              ><input
+                                aria-hidden="true"
+                                checked=""
+                                style="
+                                  position: absolute;
+                                  pointer-events: none;
+                                  opacity: 0;
+                                  margin: 0px;
+                                  transform: translateX(-100%);
+                                  width: 20px;
+                                  height: 20px;
+                                "
+                                tabindex="-1"
+                                type="radio"
+                                value="seeker"
+                              /><label
+                                class="text-sm leading-none peer-disabled:cursor-not-allowed peer-disabled:opacity-70 font-normal cursor-pointer"
+                                for="signup-role-seeker"
+                                >Hire Help</label
+                              >
+                            </div>
+                            <div class="flex items-center space-x-2">
+                              <button
+                                aria-checked="false"
+                                class="aspect-square h-5 w-5 rounded-full border-2 border-primary bg-background text-primary shadow-sm ring-offset-background transition-all focus:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50 data-[state=checked]:border-primary data-[state=checked]:bg-primary"
+                                data-radix-collection-item=""
+                                data-state="unchecked"
+                                id="signup-role-both"
+                                role="radio"
+                                tabindex="-1"
+                                type="button"
+                                value="both"
+                              ></button
+                              ><input
+                                aria-hidden="true"
+                                style="
+                                  position: absolute;
+                                  pointer-events: none;
+                                  opacity: 0;
+                                  margin: 0px;
+                                  transform: translateX(-100%);
+                                  width: 20px;
+                                  height: 20px;
+                                "
+                                tabindex="-1"
+                                type="radio"
+                                value="both"
+                              /><label
+                                class="text-sm leading-none peer-disabled:cursor-not-allowed peer-disabled:opacity-70 font-normal cursor-pointer"
+                                for="signup-role-both"
+                                >Both</label
+                              >
+                            </div>
+                          </div>
+                        </div>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                          <div class="space-y-2">
+                            <label
+                              class="text-sm font-medium peer-disabled:cursor-not-allowed peer-disabled:opacity-70 flex items-center leading-5"
+                              for="signup-password"
+                              ><span>Password <span class="text-destructive">*</span></span></label
+                            >
+                            <div class="relative">
+                              <input
+                                class="flex h-10 w-full rounded-md border border-input bg-background px-3 py-2 text-base ring-offset-background file:border-0 file:bg-transparent file:text-sm file:font-medium file:text-foreground placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50 md:text-sm pr-10"
+                                id="signup-password"
+                                placeholder="••••••••"
+                                required=""
+                                type="password"
+                                value=""
+                              /><button
+                                aria-label="Show password"
+                                class="absolute right-1 top-1/2 -translate-y-1/2 inline-flex h-9 w-9 items-center justify-center rounded-md text-muted-foreground hover:text-foreground transition-colors"
+                                tabindex="-1"
+                                type="button"
+                              >
+                                <svg
+                                  class="lucide lucide-eye h-4 w-4"
+                                  fill="none"
+                                  height="24"
+                                  stroke="currentColor"
+                                  stroke-linecap="round"
+                                  stroke-linejoin="round"
+                                  stroke-width="2"
+                                  viewbox="0 0 24 24"
+                                  width="24"
+                                  xmlns="http://www.w3.org/2000/svg"
+                                >
+                                  <path
+                                    d="M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0"
+                                  ></path>
+                                  <circle cx="12" cy="12" r="3"></circle>
+                                </svg>
+                              </button>
+                            </div>
+                          </div>
+                          <div class="space-y-2">
+                            <label
+                              class="text-sm font-medium peer-disabled:cursor-not-allowed peer-disabled:opacity-70 flex items-center gap-1.5 leading-5"
+                              for="referral-code"
+                              ><svg
+                                class="lucide lucide-gift h-4 w-4 text-primary"
+                                fill="none"
+                                height="24"
+                                stroke="currentColor"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                                stroke-width="2"
+                                viewbox="0 0 24 24"
+                                width="24"
+                                xmlns="http://www.w3.org/2000/svg"
+                              >
+                                <rect height="4" rx="1" width="18" x="3" y="8"></rect>
+                                <path d="M12 8v13"></path>
+                                <path d="M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7"></path>
+                                <path
+                                  d="M7.5 8a2.5 2.5 0 0 1 0-5A4.8 8 0 0 1 12 8a4.8 8 0 0 1 4.5-5 2.5 2.5 0 0 1 0 5"
+                                ></path></svg
+                              >Have a referral code?</label
+                            ><input
+                              class="flex h-10 w-full rounded-md border border-input bg-background px-3 py-2 text-base ring-offset-background file:border-0 file:bg-transparent file:text-sm file:font-medium file:text-foreground placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50 md:text-sm uppercase tracking-widest"
+                              id="referral-code"
+                              maxlength="8"
+                              placeholder="Enter referral code (optional)"
+                              type="text"
+                              value=""
+                            />
+                          </div>
+                          <div class="md:col-span-2 flex items-start space-x-2">
+                            <button
+                              aria-checked="false"
+                              class="peer h-4 w-4 shrink-0 rounded-sm border border-primary ring-offset-background focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50 data-[state=checked]:bg-primary data-[state=checked]:text-primary-foreground"
+                              data-state="unchecked"
+                              id="terms"
+                              role="checkbox"
+                              type="button"
+                              value="on"
+                            ></button
+                            ><input
+                              aria-hidden="true"
+                              style="
+                                position: absolute;
+                                pointer-events: none;
+                                opacity: 0;
+                                margin: 0px;
+                                transform: translateX(-100%);
+                                width: 16px;
+                                height: 16px;
+                              "
+                              tabindex="-1"
+                              type="checkbox"
+                              value="on"
+                            /><label
+                              class="text-sm leading-none peer-disabled:cursor-not-allowed peer-disabled:opacity-70"
+                              for="terms"
+                              >I agree to the
+                              <a
+                                class="text-primary hover:underline"
+                                href="../legal/index.html?tab=terms"
+                                target="_blank"
+                                >Terms of Use</a
+                              >
+                              and
+                              <a
+                                class="text-primary hover:underline"
+                                href="../legal/index.html?tab=privacy"
+                                target="_blank"
+                                >Privacy Policy</a
+                              ></label
+                            >
+                          </div>
+                        </div>
+                        <button
+                          class="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-xl text-sm font-medium ring-offset-background transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 active:scale-[0.97] bg-primary text-primary-foreground hover:bg-primary/90 h-10 px-4 py-2 w-full"
+                          disabled=""
+                          type="submit"
+                        >
+                          Create Account
+                        </button>
+                      </form>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="w-full max-w-lg lg:hidden mt-6 px-1">
+                <ul class="space-y-2">
+                  <li class="flex items-center gap-2 text-sm text-muted-foreground">
+                    <svg
+                      class="lucide lucide-check h-4 w-4 shrink-0 text-primary"
+                      fill="none"
+                      height="24"
+                      stroke="currentColor"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="3"
+                      viewbox="0 0 24 24"
+                      width="24"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path d="M20 6 9 17l-5-5"></path></svg
+                    ><span>$10 launch credit on signup</span>
+                  </li>
+                  <li class="flex items-center gap-2 text-sm text-muted-foreground">
+                    <svg
+                      class="lucide lucide-check h-4 w-4 shrink-0 text-primary"
+                      fill="none"
+                      height="24"
+                      stroke="currentColor"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="3"
+                      viewbox="0 0 24 24"
+                      width="24"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path d="M20 6 9 17l-5-5"></path></svg
+                    ><span>Verified, safe community (14+)</span>
+                  </li>
+                  <li class="flex items-center gap-2 text-sm text-muted-foreground">
+                    <svg
+                      class="lucide lucide-check h-4 w-4 shrink-0 text-primary"
+                      fill="none"
+                      height="24"
+                      stroke="currentColor"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="3"
+                      viewbox="0 0 24 24"
+                      width="24"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path d="M20 6 9 17l-5-5"></path></svg
+                    ><span>Local jobs, rentals &amp; volunteering</span>
+                  </li>
+                  <li class="flex items-center gap-2 text-sm text-muted-foreground">
+                    <svg
+                      class="lucide lucide-check h-4 w-4 shrink-0 text-primary"
+                      fill="none"
+                      height="24"
+                      stroke="currentColor"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="3"
+                      viewbox="0 0 24 24"
+                      width="24"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path d="M20 6 9 17l-5-5"></path></svg
+                    ><span>Stripe-secured payouts</span>
+                  </li>
+                </ul>
+                <p class="mt-4 text-sm text-muted-foreground">
+                  Need help signing in?
+                  <a class="underline text-foreground" href="mailto:support@neighbrhub.com">support@neighbrhub.com</a>
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <site-footer></site-footer
+      ><template data-recovery-dialog=""
+        ><div
+          aria-describedby="radix-_r_q_"
+          aria-labelledby="radix-_r_p_"
+          class="fixed left-[50%] top-[50%] z-[70] grid w-full max-w-lg max-h-[90svh] overflow-y-auto translate-x-[-50%] translate-y-[-50%] gap-4 border bg-background p-6 shadow-lg duration-200 data-[state=open]:animate-in data-[state=closed]:animate-out data-[state=closed]:fade-out-0 data-[state=open]:fade-in-0 data-[state=closed]:zoom-out-95 data-[state=open]:zoom-in-95 data-[state=closed]:slide-out-to-left-1/2 data-[state=closed]:slide-out-to-top-[48%] data-[state=open]:slide-in-from-left-1/2 data-[state=open]:slide-in-from-top-[48%] sm:rounded-lg sm:max-w-md"
+          data-state="open"
+          id="radix-_r_o_"
+          role="dialog"
+          style="pointer-events: auto"
+          tabindex="-1"
+        >
+          <div class="flex flex-col space-y-1.5 text-center sm:text-left">
+            <h2 class="text-lg font-semibold leading-none tracking-tight" id="radix-_r_p_">Account recovery</h2>
+            <p class="text-sm text-muted-foreground" id="radix-_r_q_">
+              Enter your email below. You can reset your password, or resend the confirmation email if you never
+              verified your account.
+            </p>
+          </div>
+          <div class="space-y-4">
+            <div class="space-y-2">
+              <label
+                class="text-sm font-medium leading-none peer-disabled:cursor-not-allowed peer-disabled:opacity-70"
+                for="recovery-email"
+                >Email address</label
+              ><input
+                class="flex h-10 w-full rounded-md border border-input bg-background px-3 py-2 text-base ring-offset-background file:border-0 file:bg-transparent file:text-sm file:font-medium file:text-foreground placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50 md:text-sm"
+                id="recovery-email"
+                placeholder="you@example.com"
+                required=""
+                type="email"
+                value=""
+              />
+            </div>
+            <div class="space-y-2">
+              <button
+                class="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-xl text-sm font-medium ring-offset-background transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 active:scale-[0.97] bg-primary text-primary-foreground hover:bg-primary/90 h-10 px-4 py-2 w-full"
+                type="button"
+              >
+                <svg
+                  class="lucide lucide-mail mr-2 h-4 w-4"
+                  fill="none"
+                  height="24"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  viewbox="0 0 24 24"
+                  width="24"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <rect height="16" rx="2" width="20" x="2" y="4"></rect>
+                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path></svg
+                >Send password reset link</button
+              ><button
+                class="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-xl text-sm font-medium ring-offset-background transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 active:scale-[0.97] border border-input bg-background hover:bg-accent hover:text-accent-foreground h-10 px-4 py-2 w-full"
+                type="button"
+              >
+                <svg
+                  class="lucide lucide-mail-check mr-2 h-4 w-4"
+                  fill="none"
+                  height="24"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  viewbox="0 0 24 24"
+                  width="24"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path d="M22 13V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v12c0 1.1.9 2 2 2h8"></path>
+                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                  <path d="m16 19 2 2 4-4"></path></svg
+                >Resend confirmation email
+              </button>
+            </div>
+            <p class="text-xs text-muted-foreground">
+              Tip: confirmation and reset emails sometimes land in your spam or junk folder. If you signed up but never
+              verified, use "Resend confirmation email" first.
+            </p>
+          </div>
+          <button
+            class="absolute right-4 top-4 rounded-sm ring-offset-background transition-all hover:scale-110 focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 disabled:pointer-events-none bg-primary/10 hover:bg-primary/20 p-2"
+            type="button"
+          >
+            <svg
+              class="lucide lucide-x h-5 w-5 text-foreground"
+              fill="none"
+              height="24"
+              stroke="currentColor"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              viewbox="0 0 24 24"
+              width="24"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path d="M18 6 6 18"></path>
+              <path d="m6 6 12 12"></path></svg
+            ><span class="sr-only">Close</span>
+          </button>
+        </div></template
+      ><template data-dob-calendar=""
+        ><div
+          class="z-[80] rounded-md border bg-popover text-popover-foreground shadow-md outline-none data-[state=open]:animate-in data-[state=closed]:animate-out data-[state=closed]:fade-out-0 data-[state=open]:fade-in-0 data-[state=closed]:zoom-out-95 data-[state=open]:zoom-in-95 data-[side=bottom]:slide-in-from-top-2 data-[side=left]:slide-in-from-right-2 data-[side=right]:slide-in-from-left-2 data-[side=top]:slide-in-from-bottom-2 w-auto p-0"
+          data-align="start"
+          data-side="top"
+          data-state="open"
+          id="radix-_r_16_"
+          role="dialog"
+          style="
+            --radix-popover-content-transform-origin: var(--radix-popper-transform-origin);
+            --radix-popover-content-available-width: var(--radix-popper-available-width);
+            --radix-popover-content-available-height: var(--radix-popper-available-height);
+            --radix-popover-trigger-width: var(--radix-popper-anchor-width);
+            --radix-popover-trigger-height: var(--radix-popper-anchor-height);
+          "
+          tabindex="-1"
+        >
+          <div class="flex items-center justify-between p-3 border-b">
+            <button
+              aria-autocomplete="none"
+              aria-expanded="false"
+              class="flex items-center justify-between rounded-lg border border-input bg-background px-3 py-2 text-sm ring-offset-background shadow-sm transition-colors hover:bg-muted/50 placeholder:text-muted-foreground focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50 [&amp;&gt;span]:line-clamp-1 w-[120px] h-8"
+              data-state="closed"
+              dir="ltr"
+              role="combobox"
+              type="button"
+            >
+              <span style="pointer-events: none">January</span
+              ><svg
+                aria-hidden="true"
+                class="lucide lucide-chevron-down h-4 w-4 opacity-50 transition-transform duration-200"
+                fill="none"
+                height="24"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                viewbox="0 0 24 24"
+                width="24"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path d="m6 9 6 6 6-6"></path>
+              </svg></button
+            ><button
+              aria-autocomplete="none"
+              aria-expanded="false"
+              class="flex items-center justify-between rounded-lg border border-input bg-background px-3 py-2 text-sm ring-offset-background shadow-sm transition-colors hover:bg-muted/50 placeholder:text-muted-foreground focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50 [&amp;&gt;span]:line-clamp-1 w-[100px] h-8"
+              data-state="closed"
+              dir="ltr"
+              role="combobox"
+              type="button"
+            >
+              <span style="pointer-events: none">2000</span
+              ><svg
+                aria-hidden="true"
+                class="lucide lucide-chevron-down h-4 w-4 opacity-50 transition-transform duration-200"
+                fill="none"
+                height="24"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                viewbox="0 0 24 24"
+                width="24"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path d="m6 9 6 6 6-6"></path>
+              </svg>
+            </button>
+          </div>
+          <div class="rdp p-3 pointer-events-auto">
+            <div class="flex flex-col sm:flex-row space-y-4 sm:space-x-4 sm:space-y-0">
+              <div class="space-y-4 rdp-caption_start rdp-caption_end">
+                <div class="flex justify-center pt-1 relative items-center">
+                  <div aria-live="polite" class="text-sm font-medium" id="react-day-picker-1" role="presentation">
+                    January 2000
+                  </div>
+                  <div class="space-x-1 flex items-center">
+                    <button
+                      aria-label="Go to previous month"
+                      class="rdp-button_reset rdp-button inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-xl text-sm font-medium ring-offset-background transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 active:scale-[0.97] border border-input hover:bg-accent hover:text-accent-foreground h-7 w-7 bg-transparent p-0 opacity-50 hover:opacity-100 absolute left-1"
+                      name="previous-month"
+                      type="button"
+                    >
+                      <svg
+                        class="lucide lucide-chevron-left h-4 w-4"
+                        fill="none"
+                        height="24"
+                        stroke="currentColor"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        stroke-width="2"
+                        viewbox="0 0 24 24"
+                        width="24"
+                        xmlns="http://www.w3.org/2000/svg"
+                      >
+                        <path d="m15 18-6-6 6-6"></path>
+                      </svg></button
+                    ><button
+                      aria-label="Go to next month"
+                      class="rdp-button_reset rdp-button inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-xl text-sm font-medium ring-offset-background transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 active:scale-[0.97] border border-input hover:bg-accent hover:text-accent-foreground h-7 w-7 bg-transparent p-0 opacity-50 hover:opacity-100 absolute right-1"
+                      name="next-month"
+                      type="button"
+                    >
+                      <svg
+                        class="lucide lucide-chevron-right h-4 w-4"
+                        fill="none"
+                        height="24"
+                        stroke="currentColor"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        stroke-width="2"
+                        viewbox="0 0 24 24"
+                        width="24"
+                        xmlns="http://www.w3.org/2000/svg"
+                      >
+                        <path d="m9 18 6-6-6-6"></path>
+                      </svg>
+                    </button>
+                  </div>
+                </div>
+                <table aria-labelledby="react-day-picker-1" class="w-full border-collapse space-y-1" role="grid">
+                  <thead class="rdp-head">
+                    <tr class="flex">
+                      <th
+                        aria-label="Sunday"
+                        class="text-muted-foreground rounded-md w-9 font-normal text-[0.8rem]"
+                        scope="col"
+                      >
+                        Su
+                      </th>
+                      <th
+                        aria-label="Monday"
+                        class="text-muted-foreground rounded-md w-9 font-normal text-[0.8rem]"
+                        scope="col"
+                      >
+                        Mo
+                      </th>
+                      <th
+                        aria-label="Tuesday"
+                        class="text-muted-foreground rounded-md w-9 font-normal text-[0.8rem]"
+                        scope="col"
+                      >
+                        Tu
+                      </th>
+                      <th
+                        aria-label="Wednesday"
+                        class="text-muted-foreground rounded-md w-9 font-normal text-[0.8rem]"
+                        scope="col"
+                      >
+                        We
+                      </th>
+                      <th
+                        aria-label="Thursday"
+                        class="text-muted-foreground rounded-md w-9 font-normal text-[0.8rem]"
+                        scope="col"
+                      >
+                        Th
+                      </th>
+                      <th
+                        aria-label="Friday"
+                        class="text-muted-foreground rounded-md w-9 font-normal text-[0.8rem]"
+                        scope="col"
+                      >
+                        Fr
+                      </th>
+                      <th
+                        aria-label="Saturday"
+                        class="text-muted-foreground rounded-md w-9 font-normal text-[0.8rem]"
+                        scope="col"
+                      >
+                        Sa
+                      </th>
+                    </tr>
+                  </thead>
+                  <tbody class="rdp-tbody">
+                    <tr class="flex w-full mt-2">
+                      <td
+                        class="h-9 w-9 text-center text-sm p-0 relative [&amp;:has([aria-selected].day-range-end)]:rounded-r-md [&amp;:has([aria-selected].day-outside)]:bg-accent/50 [&amp;:has([aria-selected])]:bg-accent first:[&amp;:has([aria-selected])]:rounded-l-md last:[&amp;:has([aria-selected])]:rounded-r-md focus-within:relative focus-within:z-20"
+                        role="presentation"
+                      >
+                        <button
+                          class="rdp-button_reset rdp-button inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-xl text-sm ring-offset-background transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 active:scale-[0.97] hover:bg-accent hover:text-accent-foreground h-9 w-9 p-0 font-normal aria-selected:opacity-100 day-outside text-muted-foreground opacity-50 aria-selected:bg-accent/50 aria-selected:text-muted-foreground aria-selected:opacity-30"
+                          name="day"
+                          role="gridcell"
+                          tabindex="-1"
+                          type="button"
+                        >
+                          26
+                        </button>
+                      </td>
+                      <td
+                        class="h-9 w-9 text-center text-sm p-0 relative [&amp;:has([aria-selected].day-range-end)]:rounded-r-md [&amp;:has([aria-selected].day-outside)]:bg-accent/50 [&amp;:has([aria-selected])]:bg-accent first:[&amp;:has([aria-selected])]:rounded-l-md last:[&amp;:has([aria-selected])]:rounded-r-md focus-within:relative focus-within:z-20"
+                        role="presentation"
+                      >
+                        <button
+                          class="rdp-button_reset rdp-button inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-xl text-sm ring-offset-background transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 active:scale-[0.97] hover:bg-accent hover:text-accent-foreground h-9 w-9 p-0 font-normal aria-selected:opacity-100 day-outside text-muted-foreground opacity-50 aria-selected:bg-accent/50 aria-selected:text-muted-foreground aria-selected:opacity-30"
+                          name="day"
+                          role="gridcell"
+                          tabindex="-1"
+                          type="button"
+                        >
+                          27
+                        </button>
+                      </td>
+                      <td
+                        class="h-9 w-9 text-center text-sm p-0 relative [&amp;:has([aria-selected].day-range-end)]:rounded-r-md [&amp;:has([aria-selected].day-outside)]:bg-accent/50 [&amp;:has([aria-selected])]:bg-accent first:[&amp;:has([aria-selected])]:rounded-l-md last:[&amp;:has([aria-selected])]:rounded-r-md focus-within:relative focus-within:z-20"
+                        role="presentation"
+                      >
+                        <button
+                          class="rdp-button_reset rdp-button inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-xl text-sm ring-offset-background transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 active:scale-[0.97] hover:bg-accent hover:text-accent-foreground h-9 w-9 p-0 font-normal aria-selected:opacity-100 day-outside text-muted-foreground opacity-50 aria-selected:bg-accent/50 aria-selected:text-muted-foreground aria-selected:opacity-30"
+                          name="day"
+                          role="gridcell"
+                          tabindex="-1"
+                          type="button"
+                        >
+                          28
+                        </button>
+                      </td>
+                      <td
+                        class="h-9 w-9 text-center text-sm p-0 relative [&amp;:has([aria-selected].day-range-end)]:rounded-r-md [&amp;:has([aria-selected].day-outside)]:bg-accent/50 [&amp;:has([aria-selected])]:bg-accent first:[&amp;:has([aria-selected])]:rounded-l-md last:[&amp;:has([aria-selected])]:rounded-r-md focus-within:relative focus-within:z-20"
+                        role="presentation"
+                      >
+                        <button
+                          class="rdp-button_reset rdp-button inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-xl text-sm ring-offset-background transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 active:scale-[0.97] hover:bg-accent hover:text-accent-foreground h-9 w-9 p-0 font-normal aria-selected:opacity-100 day-outside text-muted-foreground opacity-50 aria-selected:bg-accent/50 aria-selected:text-muted-foreground aria-selected:opacity-30"
+                          name="day"
+                          role="gridcell"
+                          tabindex="-1"
+                          type="button"
+                        >
+                          29
+                        </button>
+                      </td>
+                      <td
+                        class="h-9 w-9 text-center text-sm p-0 relative [&amp;:has([aria-selected].day-range-end)]:rounded-r-md [&amp;:has([aria-selected].day-outside)]:bg-accent/50 [&amp;:has([aria-selected])]:bg-accent first:[&amp;:has([aria-selected])]:rounded-l-md last:[&amp;:has([aria-selected])]:rounded-r-md focus-within:relative focus-within:z-20"
+                        role="presentation"
+                      >
+                        <button
+                          class="rdp-button_reset rdp-button inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-xl text-sm ring-offset-background transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 active:scale-[0.97] hover:bg-accent hover:text-accent-foreground h-9 w-9 p-0 font-normal aria-selected:opacity-100 day-outside text-muted-foreground opacity-50 aria-selected:bg-accent/50 aria-selected:text-muted-foreground aria-selected:opacity-30"
+                          name="day"
+                          role="gridcell"
+                          tabindex="-1"
+                          type="button"
+                        >
+                          30
+                        </button>
+                      </td>
+                      <td
+                        class="h-9 w-9 text-center text-sm p-0 relative [&amp;:has([aria-selected].day-range-end)]:rounded-r-md [&amp;:has([aria-selected].day-outside)]:bg-accent/50 [&amp;:has([aria-selected])]:bg-accent first:[&amp;:has([aria-selected])]:rounded-l-md last:[&amp;:has([aria-selected])]:rounded-r-md focus-within:relative focus-within:z-20"
+                        role="presentation"
+                      >
+                        <button
+                          class="rdp-button_reset rdp-button inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-xl text-sm ring-offset-background transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 active:scale-[0.97] hover:bg-accent hover:text-accent-foreground h-9 w-9 p-0 font-normal aria-selected:opacity-100 day-outside text-muted-foreground opacity-50 aria-selected:bg-accent/50 aria-selected:text-muted-foreground aria-selected:opacity-30"
+                          name="day"
+                          role="gridcell"
+                          tabindex="-1"
+                          type="button"
+                        >
+                          31
+                        </button>
+                      </td>
+                      <td
+                        class="h-9 w-9 text-center text-sm p-0 relative [&amp;:has([aria-selected].day-range-end)]:rounded-r-md [&amp;:has([aria-selected].day-outside)]:bg-accent/50 [&amp;:has([aria-selected])]:bg-accent first:[&amp;:has([aria-selected])]:rounded-l-md last:[&amp;:has([aria-selected])]:rounded-r-md focus-within:relative focus-within:z-20"
+                        role="presentation"
+                      >
+                        <button
+                          class="rdp-button_reset rdp-button inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-xl text-sm ring-offset-background transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 active:scale-[0.97] hover:bg-accent hover:text-accent-foreground h-9 w-9 p-0 font-normal aria-selected:opacity-100"
+                          name="day"
+                          role="gridcell"
+                          tabindex="0"
+                          type="button"
+                        >
+                          1
+                        </button>
+                      </td>
+                    </tr>
+                    <tr class="flex w-full mt-2">
+                      <td
+                        class="h-9 w-9 text-center text-sm p-0 relative [&amp;:has([aria-selected].day-range-end)]:rounded-r-md [&amp;:has([aria-selected].day-outside)]:bg-accent/50 [&amp;:has([aria-selected])]:bg-accent first:[&amp;:has([aria-selected])]:rounded-l-md last:[&amp;:has([aria-selected])]:rounded-r-md focus-within:relative focus-within:z-20"
+                        role="presentation"
+                      >
+                        <button
+                          class="rdp-button_reset rdp-button inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-xl text-sm ring-offset-background transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 active:scale-[0.97] hover:bg-accent hover:text-accent-foreground h-9 w-9 p-0 font-normal aria-selected:opacity-100"
+                          name="day"
+                          role="gridcell"
+                          tabindex="-1"
+                          type="button"
+                        >
+                          2
+                        </button>
+                      </td>
+                      <td
+                        class="h-9 w-9 text-center text-sm p-0 relative [&amp;:has([aria-selected].day-range-end)]:rounded-r-md [&amp;:has([aria-selected].day-outside)]:bg-accent/50 [&amp;:has([aria-selected])]:bg-accent first:[&amp;:has([aria-selected])]:rounded-l-md last:[&amp;:has([aria-selected])]:rounded-r-md focus-within:relative focus-within:z-20"
+                        role="presentation"
+                      >
+                        <button
+                          class="rdp-button_reset rdp-button inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-xl text-sm ring-offset-background transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 active:scale-[0.97] hover:bg-accent hover:text-accent-foreground h-9 w-9 p-0 font-normal aria-selected:opacity-100"
+                          name="day"
+                          role="gridcell"
+                          tabindex="-1"
+                          type="button"
+                        >
+                          3
+                        </button>
+                      </td>
+                      <td
+                        class="h-9 w-9 text-center text-sm p-0 relative [&amp;:has([aria-selected].day-range-end)]:rounded-r-md [&amp;:has([aria-selected].day-outside)]:bg-accent/50 [&amp;:has([aria-selected])]:bg-accent first:[&amp;:has([aria-selected])]:rounded-l-md last:[&amp;:has([aria-selected])]:rounded-r-md focus-within:relative focus-within:z-20"
+                        role="presentation"
+                      >
+                        <button
+                          class="rdp-button_reset rdp-button inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-xl text-sm ring-offset-background transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 active:scale-[0.97] hover:bg-accent hover:text-accent-foreground h-9 w-9 p-0 font-normal aria-selected:opacity-100"
+                          name="day"
+                          role="gridcell"
+                          tabindex="-1"
+                          type="button"
+                        >
+                          4
+                        </button>
+                      </td>
+                      <td
+                        class="h-9 w-9 text-center text-sm p-0 relative [&amp;:has([aria-selected].day-range-end)]:rounded-r-md [&amp;:has([aria-selected].day-outside)]:bg-accent/50 [&amp;:has([aria-selected])]:bg-accent first:[&amp;:has([aria-selected])]:rounded-l-md last:[&amp;:has([aria-selected])]:rounded-r-md focus-within:relative focus-within:z-20"
+                        role="presentation"
+                      >
+                        <button
+                          class="rdp-button_reset rdp-button inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-xl text-sm ring-offset-background transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 active:scale-[0.97] hover:bg-accent hover:text-accent-foreground h-9 w-9 p-0 font-normal aria-selected:opacity-100"
+                          name="day"
+                          role="gridcell"
+                          tabindex="-1"
+                          type="button"
+                        >
+                          5
+                        </button>
+                      </td>
+                      <td
+                        class="h-9 w-9 text-center text-sm p-0 relative [&amp;:has([aria-selected].day-range-end)]:rounded-r-md [&amp;:has([aria-selected].day-outside)]:bg-accent/50 [&amp;:has([aria-selected])]:bg-accent first:[&amp;:has([aria-selected])]:rounded-l-md last:[&amp;:has([aria-selected])]:rounded-r-md focus-within:relative focus-within:z-20"
+                        role="presentation"
+                      >
+                        <button
+                          class="rdp-button_reset rdp-button inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-xl text-sm ring-offset-background transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 active:scale-[0.97] hover:bg-accent hover:text-accent-foreground h-9 w-9 p-0 font-normal aria-selected:opacity-100"
+                          name="day"
+                          role="gridcell"
+                          tabindex="-1"
+                          type="button"
+                        >
+                          6
+                        </button>
+                      </td>
+                      <td
+                        class="h-9 w-9 text-center text-sm p-0 relative [&amp;:has([aria-selected].day-range-end)]:rounded-r-md [&amp;:has([aria-selected].day-outside)]:bg-accent/50 [&amp;:has([aria-selected])]:bg-accent first:[&amp;:has([aria-selected])]:rounded-l-md last:[&amp;:has([aria-selected])]:rounded-r-md focus-within:relative focus-within:z-20"
+                        role="presentation"
+                      >
+                        <button
+                          class="rdp-button_reset rdp-button inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-xl text-sm ring-offset-background transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 active:scale-[0.97] hover:bg-accent hover:text-accent-foreground h-9 w-9 p-0 font-normal aria-selected:opacity-100"
+                          name="day"
+                          role="gridcell"
+                          tabindex="-1"
+                          type="button"
+                        >
+                          7
+                        </button>
+                      </td>
+                      <td
+                        class="h-9 w-9 text-center text-sm p-0 relative [&amp;:has([aria-selected].day-range-end)]:rounded-r-md [&amp;:has([aria-selected].day-outside)]:bg-accent/50 [&amp;:has([aria-selected])]:bg-accent first:[&amp;:has([aria-selected])]:rounded-l-md last:[&amp;:has([aria-selected])]:rounded-r-md focus-within:relative focus-within:z-20"
+                        role="presentation"
+                      >
+                        <button
+                          class="rdp-button_reset rdp-button inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-xl text-sm ring-offset-background transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 active:scale-[0.97] hover:bg-accent hover:text-accent-foreground h-9 w-9 p-0 font-normal aria-selected:opacity-100"
+                          name="day"
+                          role="gridcell"
+                          tabindex="-1"
+                          type="button"
+                        >
+                          8
+                        </button>
+                      </td>
+                    </tr>
+                    <tr class="flex w-full mt-2">
+                      <td
+                        class="h-9 w-9 text-center text-sm p-0 relative [&amp;:has([aria-selected].day-range-end)]:rounded-r-md [&amp;:has([aria-selected].day-outside)]:bg-accent/50 [&amp;:has([aria-selected])]:bg-accent first:[&amp;:has([aria-selected])]:rounded-l-md last:[&amp;:has([aria-selected])]:rounded-r-md focus-within:relative focus-within:z-20"
+                        role="presentation"
+                      >
+                        <button
+                          class="rdp-button_reset rdp-button inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-xl text-sm ring-offset-background transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 active:scale-[0.97] hover:bg-accent hover:text-accent-foreground h-9 w-9 p-0 font-normal aria-selected:opacity-100"
+                          name="day"
+                          role="gridcell"
+                          tabindex="-1"
+                          type="button"
+                        >
+                          9
+                        </button>
+                      </td>
+                      <td
+                        class="h-9 w-9 text-center text-sm p-0 relative [&amp;:has([aria-selected].day-range-end)]:rounded-r-md [&amp;:has([aria-selected].day-outside)]:bg-accent/50 [&amp;:has([aria-selected])]:bg-accent first:[&amp;:has([aria-selected])]:rounded-l-md last:[&amp;:has([aria-selected])]:rounded-r-md focus-within:relative focus-within:z-20"
+                        role="presentation"
+                      >
+                        <button
+                          class="rdp-button_reset rdp-button inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-xl text-sm ring-offset-background transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 active:scale-[0.97] hover:bg-accent hover:text-accent-foreground h-9 w-9 p-0 font-normal aria-selected:opacity-100"
+                          name="day"
+                          role="gridcell"
+                          tabindex="-1"
+                          type="button"
+                        >
+                          10
+                        </button>
+                      </td>
+                      <td
+                        class="h-9 w-9 text-center text-sm p-0 relative [&amp;:has([aria-selected].day-range-end)]:rounded-r-md [&amp;:has([aria-selected].day-outside)]:bg-accent/50 [&amp;:has([aria-selected])]:bg-accent first:[&amp;:has([aria-selected])]:rounded-l-md last:[&amp;:has([aria-selected])]:rounded-r-md focus-within:relative focus-within:z-20"
+                        role="presentation"
+                      >
+                        <button
+                          class="rdp-button_reset rdp-button inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-xl text-sm ring-offset-background transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 active:scale-[0.97] hover:bg-accent hover:text-accent-foreground h-9 w-9 p-0 font-normal aria-selected:opacity-100"
+                          name="day"
+                          role="gridcell"
+                          tabindex="-1"
+                          type="button"
+                        >
+                          11
+                        </button>
+                      </td>
+                      <td
+                        class="h-9 w-9 text-center text-sm p-0 relative [&amp;:has([aria-selected].day-range-end)]:rounded-r-md [&amp;:has([aria-selected].day-outside)]:bg-accent/50 [&amp;:has([aria-selected])]:bg-accent first:[&amp;:has([aria-selected])]:rounded-l-md last:[&amp;:has([aria-selected])]:rounded-r-md focus-within:relative focus-within:z-20"
+                        role="presentation"
+                      >
+                        <button
+                          class="rdp-button_reset rdp-button inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-xl text-sm ring-offset-background transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 active:scale-[0.97] hover:bg-accent hover:text-accent-foreground h-9 w-9 p-0 font-normal aria-selected:opacity-100"
+                          name="day"
+                          role="gridcell"
+                          tabindex="-1"
+                          type="button"
+                        >
+                          12
+                        </button>
+                      </td>
+                      <td
+                        class="h-9 w-9 text-center text-sm p-0 relative [&amp;:has([aria-selected].day-range-end)]:rounded-r-md [&amp;:has([aria-selected].day-outside)]:bg-accent/50 [&amp;:has([aria-selected])]:bg-accent first:[&amp;:has([aria-selected])]:rounded-l-md last:[&amp;:has([aria-selected])]:rounded-r-md focus-within:relative focus-within:z-20"
+                        role="presentation"
+                      >
+                        <button
+                          class="rdp-button_reset rdp-button inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-xl text-sm ring-offset-background transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 active:scale-[0.97] hover:bg-accent hover:text-accent-foreground h-9 w-9 p-0 font-normal aria-selected:opacity-100"
+                          name="day"
+                          role="gridcell"
+                          tabindex="-1"
+                          type="button"
+                        >
+                          13
+                        </button>
+                      </td>
+                      <td
+                        class="h-9 w-9 text-center text-sm p-0 relative [&amp;:has([aria-selected].day-range-end)]:rounded-r-md [&amp;:has([aria-selected].day-outside)]:bg-accent/50 [&amp;:has([aria-selected])]:bg-accent first:[&amp;:has([aria-selected])]:rounded-l-md last:[&amp;:has([aria-selected])]:rounded-r-md focus-within:relative focus-within:z-20"
+                        role="presentation"
+                      >
+                        <button
+                          class="rdp-button_reset rdp-button inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-xl text-sm ring-offset-background transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 active:scale-[0.97] hover:bg-accent hover:text-accent-foreground h-9 w-9 p-0 font-normal aria-selected:opacity-100"
+                          name="day"
+                          role="gridcell"
+                          tabindex="-1"
+                          type="button"
+                        >
+                          14
+                        </button>
+                      </td>
+                      <td
+                        class="h-9 w-9 text-center text-sm p-0 relative [&amp;:has([aria-selected].day-range-end)]:rounded-r-md [&amp;:has([aria-selected].day-outside)]:bg-accent/50 [&amp;:has([aria-selected])]:bg-accent first:[&amp;:has([aria-selected])]:rounded-l-md last:[&amp;:has([aria-selected])]:rounded-r-md focus-within:relative focus-within:z-20"
+                        role="presentation"
+                      >
+                        <button
+                          class="rdp-button_reset rdp-button inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-xl text-sm ring-offset-background transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 active:scale-[0.97] hover:bg-accent hover:text-accent-foreground h-9 w-9 p-0 font-normal aria-selected:opacity-100"
+                          name="day"
+                          role="gridcell"
+                          tabindex="-1"
+                          type="button"
+                        >
+                          15
+                        </button>
+                      </td>
+                    </tr>
+                    <tr class="flex w-full mt-2">
+                      <td
+                        class="h-9 w-9 text-center text-sm p-0 relative [&amp;:has([aria-selected].day-range-end)]:rounded-r-md [&amp;:has([aria-selected].day-outside)]:bg-accent/50 [&amp;:has([aria-selected])]:bg-accent first:[&amp;:has([aria-selected])]:rounded-l-md last:[&amp;:has([aria-selected])]:rounded-r-md focus-within:relative focus-within:z-20"
+                        role="presentation"
+                      >
+                        <button
+                          class="rdp-button_reset rdp-button inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-xl text-sm ring-offset-background transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 active:scale-[0.97] hover:bg-accent hover:text-accent-foreground h-9 w-9 p-0 font-normal aria-selected:opacity-100"
+                          name="day"
+                          role="gridcell"
+                          tabindex="-1"
+                          type="button"
+                        >
+                          16
+                        </button>
+                      </td>
+                      <td
+                        class="h-9 w-9 text-center text-sm p-0 relative [&amp;:has([aria-selected].day-range-end)]:rounded-r-md [&amp;:has([aria-selected].day-outside)]:bg-accent/50 [&amp;:has([aria-selected])]:bg-accent first:[&amp;:has([aria-selected])]:rounded-l-md last:[&amp;:has([aria-selected])]:rounded-r-md focus-within:relative focus-within:z-20"
+                        role="presentation"
+                      >
+                        <button
+                          class="rdp-button_reset rdp-button inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-xl text-sm ring-offset-background transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 active:scale-[0.97] hover:bg-accent hover:text-accent-foreground h-9 w-9 p-0 font-normal aria-selected:opacity-100"
+                          name="day"
+                          role="gridcell"
+                          tabindex="-1"
+                          type="button"
+                        >
+                          17
+                        </button>
+                      </td>
+                      <td
+                        class="h-9 w-9 text-center text-sm p-0 relative [&amp;:has([aria-selected].day-range-end)]:rounded-r-md [&amp;:has([aria-selected].day-outside)]:bg-accent/50 [&amp;:has([aria-selected])]:bg-accent first:[&amp;:has([aria-selected])]:rounded-l-md last:[&amp;:has([aria-selected])]:rounded-r-md focus-within:relative focus-within:z-20"
+                        role="presentation"
+                      >
+                        <button
+                          class="rdp-button_reset rdp-button inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-xl text-sm ring-offset-background transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 active:scale-[0.97] hover:bg-accent hover:text-accent-foreground h-9 w-9 p-0 font-normal aria-selected:opacity-100"
+                          name="day"
+                          role="gridcell"
+                          tabindex="-1"
+                          type="button"
+                        >
+                          18
+                        </button>
+                      </td>
+                      <td
+                        class="h-9 w-9 text-center text-sm p-0 relative [&amp;:has([aria-selected].day-range-end)]:rounded-r-md [&amp;:has([aria-selected].day-outside)]:bg-accent/50 [&amp;:has([aria-selected])]:bg-accent first:[&amp;:has([aria-selected])]:rounded-l-md last:[&amp;:has([aria-selected])]:rounded-r-md focus-within:relative focus-within:z-20"
+                        role="presentation"
+                      >
+                        <button
+                          class="rdp-button_reset rdp-button inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-xl text-sm ring-offset-background transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 active:scale-[0.97] hover:bg-accent hover:text-accent-foreground h-9 w-9 p-0 font-normal aria-selected:opacity-100"
+                          name="day"
+                          role="gridcell"
+                          tabindex="-1"
+                          type="button"
+                        >
+                          19
+                        </button>
+                      </td>
+                      <td
+                        class="h-9 w-9 text-center text-sm p-0 relative [&amp;:has([aria-selected].day-range-end)]:rounded-r-md [&amp;:has([aria-selected].day-outside)]:bg-accent/50 [&amp;:has([aria-selected])]:bg-accent first:[&amp;:has([aria-selected])]:rounded-l-md last:[&amp;:has([aria-selected])]:rounded-r-md focus-within:relative focus-within:z-20"
+                        role="presentation"
+                      >
+                        <button
+                          class="rdp-button_reset rdp-button inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-xl text-sm ring-offset-background transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 active:scale-[0.97] hover:bg-accent hover:text-accent-foreground h-9 w-9 p-0 font-normal aria-selected:opacity-100"
+                          name="day"
+                          role="gridcell"
+                          tabindex="-1"
+                          type="button"
+                        >
+                          20
+                        </button>
+                      </td>
+                      <td
+                        class="h-9 w-9 text-center text-sm p-0 relative [&amp;:has([aria-selected].day-range-end)]:rounded-r-md [&amp;:has([aria-selected].day-outside)]:bg-accent/50 [&amp;:has([aria-selected])]:bg-accent first:[&amp;:has([aria-selected])]:rounded-l-md last:[&amp;:has([aria-selected])]:rounded-r-md focus-within:relative focus-within:z-20"
+                        role="presentation"
+                      >
+                        <button
+                          class="rdp-button_reset rdp-button inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-xl text-sm ring-offset-background transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 active:scale-[0.97] hover:bg-accent hover:text-accent-foreground h-9 w-9 p-0 font-normal aria-selected:opacity-100"
+                          name="day"
+                          role="gridcell"
+                          tabindex="-1"
+                          type="button"
+                        >
+                          21
+                        </button>
+                      </td>
+                      <td
+                        class="h-9 w-9 text-center text-sm p-0 relative [&amp;:has([aria-selected].day-range-end)]:rounded-r-md [&amp;:has([aria-selected].day-outside)]:bg-accent/50 [&amp;:has([aria-selected])]:bg-accent first:[&amp;:has([aria-selected])]:rounded-l-md last:[&amp;:has([aria-selected])]:rounded-r-md focus-within:relative focus-within:z-20"
+                        role="presentation"
+                      >
+                        <button
+                          class="rdp-button_reset rdp-button inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-xl text-sm ring-offset-background transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 active:scale-[0.97] hover:bg-accent hover:text-accent-foreground h-9 w-9 p-0 font-normal aria-selected:opacity-100"
+                          name="day"
+                          role="gridcell"
+                          tabindex="-1"
+                          type="button"
+                        >
+                          22
+                        </button>
+                      </td>
+                    </tr>
+                    <tr class="flex w-full mt-2">
+                      <td
+                        class="h-9 w-9 text-center text-sm p-0 relative [&amp;:has([aria-selected].day-range-end)]:rounded-r-md [&amp;:has([aria-selected].day-outside)]:bg-accent/50 [&amp;:has([aria-selected])]:bg-accent first:[&amp;:has([aria-selected])]:rounded-l-md last:[&amp;:has([aria-selected])]:rounded-r-md focus-within:relative focus-within:z-20"
+                        role="presentation"
+                      >
+                        <button
+                          class="rdp-button_reset rdp-button inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-xl text-sm ring-offset-background transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 active:scale-[0.97] hover:bg-accent hover:text-accent-foreground h-9 w-9 p-0 font-normal aria-selected:opacity-100"
+                          name="day"
+                          role="gridcell"
+                          tabindex="-1"
+                          type="button"
+                        >
+                          23
+                        </button>
+                      </td>
+                      <td
+                        class="h-9 w-9 text-center text-sm p-0 relative [&amp;:has([aria-selected].day-range-end)]:rounded-r-md [&amp;:has([aria-selected].day-outside)]:bg-accent/50 [&amp;:has([aria-selected])]:bg-accent first:[&amp;:has([aria-selected])]:rounded-l-md last:[&amp;:has([aria-selected])]:rounded-r-md focus-within:relative focus-within:z-20"
+                        role="presentation"
+                      >
+                        <button
+                          class="rdp-button_reset rdp-button inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-xl text-sm ring-offset-background transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 active:scale-[0.97] hover:bg-accent hover:text-accent-foreground h-9 w-9 p-0 font-normal aria-selected:opacity-100"
+                          name="day"
+                          role="gridcell"
+                          tabindex="-1"
+                          type="button"
+                        >
+                          24
+                        </button>
+                      </td>
+                      <td
+                        class="h-9 w-9 text-center text-sm p-0 relative [&amp;:has([aria-selected].day-range-end)]:rounded-r-md [&amp;:has([aria-selected].day-outside)]:bg-accent/50 [&amp;:has([aria-selected])]:bg-accent first:[&amp;:has([aria-selected])]:rounded-l-md last:[&amp;:has([aria-selected])]:rounded-r-md focus-within:relative focus-within:z-20"
+                        role="presentation"
+                      >
+                        <button
+                          class="rdp-button_reset rdp-button inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-xl text-sm ring-offset-background transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 active:scale-[0.97] hover:bg-accent hover:text-accent-foreground h-9 w-9 p-0 font-normal aria-selected:opacity-100"
+                          name="day"
+                          role="gridcell"
+                          tabindex="-1"
+                          type="button"
+                        >
+                          25
+                        </button>
+                      </td>
+                      <td
+                        class="h-9 w-9 text-center text-sm p-0 relative [&amp;:has([aria-selected].day-range-end)]:rounded-r-md [&amp;:has([aria-selected].day-outside)]:bg-accent/50 [&amp;:has([aria-selected])]:bg-accent first:[&amp;:has([aria-selected])]:rounded-l-md last:[&amp;:has([aria-selected])]:rounded-r-md focus-within:relative focus-within:z-20"
+                        role="presentation"
+                      >
+                        <button
+                          class="rdp-button_reset rdp-button inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-xl text-sm ring-offset-background transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 active:scale-[0.97] hover:bg-accent hover:text-accent-foreground h-9 w-9 p-0 font-normal aria-selected:opacity-100"
+                          name="day"
+                          role="gridcell"
+                          tabindex="-1"
+                          type="button"
+                        >
+                          26
+                        </button>
+                      </td>
+                      <td
+                        class="h-9 w-9 text-center text-sm p-0 relative [&amp;:has([aria-selected].day-range-end)]:rounded-r-md [&amp;:has([aria-selected].day-outside)]:bg-accent/50 [&amp;:has([aria-selected])]:bg-accent first:[&amp;:has([aria-selected])]:rounded-l-md last:[&amp;:has([aria-selected])]:rounded-r-md focus-within:relative focus-within:z-20"
+                        role="presentation"
+                      >
+                        <button
+                          class="rdp-button_reset rdp-button inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-xl text-sm ring-offset-background transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 active:scale-[0.97] hover:bg-accent hover:text-accent-foreground h-9 w-9 p-0 font-normal aria-selected:opacity-100"
+                          name="day"
+                          role="gridcell"
+                          tabindex="-1"
+                          type="button"
+                        >
+                          27
+                        </button>
+                      </td>
+                      <td
+                        class="h-9 w-9 text-center text-sm p-0 relative [&amp;:has([aria-selected].day-range-end)]:rounded-r-md [&amp;:has([aria-selected].day-outside)]:bg-accent/50 [&amp;:has([aria-selected])]:bg-accent first:[&amp;:has([aria-selected])]:rounded-l-md last:[&amp;:has([aria-selected])]:rounded-r-md focus-within:relative focus-within:z-20"
+                        role="presentation"
+                      >
+                        <button
+                          class="rdp-button_reset rdp-button inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-xl text-sm ring-offset-background transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 active:scale-[0.97] hover:bg-accent hover:text-accent-foreground h-9 w-9 p-0 font-normal aria-selected:opacity-100"
+                          name="day"
+                          role="gridcell"
+                          tabindex="-1"
+                          type="button"
+                        >
+                          28
+                        </button>
+                      </td>
+                      <td
+                        class="h-9 w-9 text-center text-sm p-0 relative [&amp;:has([aria-selected].day-range-end)]:rounded-r-md [&amp;:has([aria-selected].day-outside)]:bg-accent/50 [&amp;:has([aria-selected])]:bg-accent first:[&amp;:has([aria-selected])]:rounded-l-md last:[&amp;:has([aria-selected])]:rounded-r-md focus-within:relative focus-within:z-20"
+                        role="presentation"
+                      >
+                        <button
+                          class="rdp-button_reset rdp-button inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-xl text-sm ring-offset-background transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 active:scale-[0.97] hover:bg-accent hover:text-accent-foreground h-9 w-9 p-0 font-normal aria-selected:opacity-100"
+                          name="day"
+                          role="gridcell"
+                          tabindex="-1"
+                          type="button"
+                        >
+                          29
+                        </button>
+                      </td>
+                    </tr>
+                    <tr class="flex w-full mt-2">
+                      <td
+                        class="h-9 w-9 text-center text-sm p-0 relative [&amp;:has([aria-selected].day-range-end)]:rounded-r-md [&amp;:has([aria-selected].day-outside)]:bg-accent/50 [&amp;:has([aria-selected])]:bg-accent first:[&amp;:has([aria-selected])]:rounded-l-md last:[&amp;:has([aria-selected])]:rounded-r-md focus-within:relative focus-within:z-20"
+                        role="presentation"
+                      >
+                        <button
+                          class="rdp-button_reset rdp-button inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-xl text-sm ring-offset-background transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 active:scale-[0.97] hover:bg-accent hover:text-accent-foreground h-9 w-9 p-0 font-normal aria-selected:opacity-100"
+                          name="day"
+                          role="gridcell"
+                          tabindex="-1"
+                          type="button"
+                        >
+                          30
+                        </button>
+                      </td>
+                      <td
+                        class="h-9 w-9 text-center text-sm p-0 relative [&amp;:has([aria-selected].day-range-end)]:rounded-r-md [&amp;:has([aria-selected].day-outside)]:bg-accent/50 [&amp;:has([aria-selected])]:bg-accent first:[&amp;:has([aria-selected])]:rounded-l-md last:[&amp;:has([aria-selected])]:rounded-r-md focus-within:relative focus-within:z-20"
+                        role="presentation"
+                      >
+                        <button
+                          class="rdp-button_reset rdp-button inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-xl text-sm ring-offset-background transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 active:scale-[0.97] hover:bg-accent hover:text-accent-foreground h-9 w-9 p-0 font-normal aria-selected:opacity-100"
+                          name="day"
+                          role="gridcell"
+                          tabindex="-1"
+                          type="button"
+                        >
+                          31
+                        </button>
+                      </td>
+                      <td
+                        class="h-9 w-9 text-center text-sm p-0 relative [&amp;:has([aria-selected].day-range-end)]:rounded-r-md [&amp;:has([aria-selected].day-outside)]:bg-accent/50 [&amp;:has([aria-selected])]:bg-accent first:[&amp;:has([aria-selected])]:rounded-l-md last:[&amp;:has([aria-selected])]:rounded-r-md focus-within:relative focus-within:z-20"
+                        role="presentation"
+                      >
+                        <button
+                          class="rdp-button_reset rdp-button inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-xl text-sm ring-offset-background transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 active:scale-[0.97] hover:bg-accent hover:text-accent-foreground h-9 w-9 p-0 font-normal aria-selected:opacity-100 day-outside text-muted-foreground opacity-50 aria-selected:bg-accent/50 aria-selected:text-muted-foreground aria-selected:opacity-30"
+                          name="day"
+                          role="gridcell"
+                          tabindex="-1"
+                          type="button"
+                        >
+                          1
+                        </button>
+                      </td>
+                      <td
+                        class="h-9 w-9 text-center text-sm p-0 relative [&amp;:has([aria-selected].day-range-end)]:rounded-r-md [&amp;:has([aria-selected].day-outside)]:bg-accent/50 [&amp;:has([aria-selected])]:bg-accent first:[&amp;:has([aria-selected])]:rounded-l-md last:[&amp;:has([aria-selected])]:rounded-r-md focus-within:relative focus-within:z-20"
+                        role="presentation"
+                      >
+                        <button
+                          class="rdp-button_reset rdp-button inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-xl text-sm ring-offset-background transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 active:scale-[0.97] hover:bg-accent hover:text-accent-foreground h-9 w-9 p-0 font-normal aria-selected:opacity-100 day-outside text-muted-foreground opacity-50 aria-selected:bg-accent/50 aria-selected:text-muted-foreground aria-selected:opacity-30"
+                          name="day"
+                          role="gridcell"
+                          tabindex="-1"
+                          type="button"
+                        >
+                          2
+                        </button>
+                      </td>
+                      <td
+                        class="h-9 w-9 text-center text-sm p-0 relative [&amp;:has([aria-selected].day-range-end)]:rounded-r-md [&amp;:has([aria-selected].day-outside)]:bg-accent/50 [&amp;:has([aria-selected])]:bg-accent first:[&amp;:has([aria-selected])]:rounded-l-md last:[&amp;:has([aria-selected])]:rounded-r-md focus-within:relative focus-within:z-20"
+                        role="presentation"
+                      >
+                        <button
+                          class="rdp-button_reset rdp-button inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-xl text-sm ring-offset-background transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 active:scale-[0.97] hover:bg-accent hover:text-accent-foreground h-9 w-9 p-0 font-normal aria-selected:opacity-100 day-outside text-muted-foreground opacity-50 aria-selected:bg-accent/50 aria-selected:text-muted-foreground aria-selected:opacity-30"
+                          name="day"
+                          role="gridcell"
+                          tabindex="-1"
+                          type="button"
+                        >
+                          3
+                        </button>
+                      </td>
+                      <td
+                        class="h-9 w-9 text-center text-sm p-0 relative [&amp;:has([aria-selected].day-range-end)]:rounded-r-md [&amp;:has([aria-selected].day-outside)]:bg-accent/50 [&amp;:has([aria-selected])]:bg-accent first:[&amp;:has([aria-selected])]:rounded-l-md last:[&amp;:has([aria-selected])]:rounded-r-md focus-within:relative focus-within:z-20"
+                        role="presentation"
+                      >
+                        <button
+                          class="rdp-button_reset rdp-button inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-xl text-sm ring-offset-background transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 active:scale-[0.97] hover:bg-accent hover:text-accent-foreground h-9 w-9 p-0 font-normal aria-selected:opacity-100 day-outside text-muted-foreground opacity-50 aria-selected:bg-accent/50 aria-selected:text-muted-foreground aria-selected:opacity-30"
+                          name="day"
+                          role="gridcell"
+                          tabindex="-1"
+                          type="button"
+                        >
+                          4
+                        </button>
+                      </td>
+                      <td
+                        class="h-9 w-9 text-center text-sm p-0 relative [&amp;:has([aria-selected].day-range-end)]:rounded-r-md [&amp;:has([aria-selected].day-outside)]:bg-accent/50 [&amp;:has([aria-selected])]:bg-accent first:[&amp;:has([aria-selected])]:rounded-l-md last:[&amp;:has([aria-selected])]:rounded-r-md focus-within:relative focus-within:z-20"
+                        role="presentation"
+                      >
+                        <button
+                          class="rdp-button_reset rdp-button inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-xl text-sm ring-offset-background transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 active:scale-[0.97] hover:bg-accent hover:text-accent-foreground h-9 w-9 p-0 font-normal aria-selected:opacity-100 day-outside text-muted-foreground opacity-50 aria-selected:bg-accent/50 aria-selected:text-muted-foreground aria-selected:opacity-30"
+                          name="day"
+                          role="gridcell"
+                          tabindex="-1"
+                          type="button"
+                        >
+                          5
+                        </button>
+                      </td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        </div></template
+      >
+    </div>
+  </body>
+</html>
