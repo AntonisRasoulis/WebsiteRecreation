@@ -25,7 +25,7 @@ Then open http://localhost:8000.
 
 ## What works like the real site
 
-- **All 145 public pages**, at every screen size (phone layout with the bottom
+- **All 129 public pages**, at every screen size (phone layout with the bottom
   bar, tablet, desktop), and **dark mode** (the moon/sun button; it follows your
   device's setting until you pick one).
 - **Header menus** ("Know More", "Jobs", the phone bar's search menu), the

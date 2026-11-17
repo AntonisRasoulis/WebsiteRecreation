@@ -28,11 +28,6 @@
     box.innerHTML = NH.fill(markup).trim();
     return box.firstElementChild;
   }
-  function nodesFrom(markup) {
-    var box = doc.createElement("div");
-    box.innerHTML = NH.fill(markup).trim();
-    return Array.prototype.slice.call(box.children);
-  }
   function addClasses(el, list) {
     list.split(/\s+/).forEach(function (c) {
       if (c) el.classList.add(c);
