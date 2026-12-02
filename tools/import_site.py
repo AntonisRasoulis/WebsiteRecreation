@@ -234,7 +234,9 @@ def swap_layout(root):
         active = 'none'
         tab = header.find(attrs={'data-active': 'true'})
         if tab is not None:
-            active = 'home' if tab.get('href') == '/' else (tab.get('aria-label') or tab.get_text(strip=True)).lower()
+            label = (tab.get('aria-label') or tab.get_text(strip=True)).lower()
+            # The tab says "Jobs & Volunteering"; layout.js calls it "jobs".
+            active = 'home' if tab.get('href') == '/' else ('jobs' if label.startswith('jobs') else label)
         parent = header.parent
         skip = parent.find('a', href='#main-content', recursive=False)
         if skip:

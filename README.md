@@ -5,8 +5,11 @@ the real site, so design and UX changes can be tried out and shown without touch
 the live site. Nothing here connects to NeighbrHub's servers: there are no accounts,
 and forms never send anything.
 
-The copy was taken on **November 17, 2026**. Job listings, partners and event photos
-are as they were on the live site that day.
+The copy was first taken on **November 17, 2026** and brought up to date on
+**December 2, 2026** (the volunteering relaunch: the "Jobs & Volunteering" menu, the
+Volunteer Opportunities and For Community pages, the new sign-up first step, and the
+latest job listings). Job listings, partners and event photos are as they were on
+the live site that day.
 
 ## Opening it
 
@@ -25,10 +28,10 @@ Then open http://localhost:8000.
 
 ## What works like the real site
 
-- **All 129 public pages**, at every screen size (phone layout with the bottom
+- **All 131 public pages**, at every screen size (phone layout with the bottom
   bar, tablet, desktop), and **dark mode** (the moon/sun button; it follows your
   device's setting until you pick one).
-- **Header menus** ("Know More", "Jobs", the phone bar's search menu), the
+- **Header menus** ("Know More", "Jobs & Volunteering", the phone bar's search menu), the
   **cookie banner**, the **help chat** (it gives the same "please sign in"
   answer the real site gives visitors), the **feedback form** with its checks and
   messages, and the **newsletter** box in the footer.
@@ -39,7 +42,11 @@ Then open http://localhost:8000.
   Share menu. Links like the homepage's job type buttons open it with a category
   picked.
 - **Sign in / Sign up**: both tabs, show password, the Account recovery dialog,
-  the date-of-birth calendar, phone formatting and the form checks.
+  and sign-up's first step ("How will you use NeighbrHub?") with its three forms
+  (person, volunteer only, organization) and Back link, each with the
+  date-of-birth calendar, phone formatting and the form checks.
+- **Volunteer Opportunities**: the Filters panel (category, near me, when, sort
+  by). Like the real site when it was copied, it lists no opportunities yet.
 - **Legal Center**: all 18 documents, picked from the side list (a dropdown on
   phones) or by links such as Privacy Policy and Terms.
 - **FAQ and guide pages**: the answers open and close like the real ones.
@@ -58,8 +65,8 @@ Then open http://localhost:8000.
 - **Forms don't send anything.** After their checks they show the message the real
   site shows when it works ("Message sent!", "Account created successfully!",
   "Feedback Submitted"...).
-- **Job search covers the 10 jobs in the snapshot.** The real site searches its
-  live database (so, for example, "flyer" finds one extra older job there).
+- **Job search covers the 9 jobs in the snapshot.** The real site searches its
+  live database (so it can also find older jobs that aren't listed).
 - **Not included:** address suggestions while typing on the sign-up form, and the
   robot check on the Interno sign-up (the copy skips it).
 - **Addresses end in `/index.html`** (for example `faq/index.html`), so that pages

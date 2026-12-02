@@ -1,6 +1,6 @@
 # NeighbrHub copy: notes for working on this repo
 
-A static copy of neighbrhub.com (129 pages) that an intern on NeighbrHub's marketing
+A static copy of neighbrhub.com (131 pages, last refreshed Dec 2, 2026) that an intern on NeighbrHub's marketing
 and UX team uses to try out and show changes. Read README.md first: it explains what
 works, what's different from the real site, and where things live.
 

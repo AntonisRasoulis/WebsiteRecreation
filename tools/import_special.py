@@ -266,6 +266,23 @@ def handlers(cap, imp):
                 t['data-auth-tab'] = 'signin' if t.get('aria-controls', '').endswith('signin') else 'signup'
         signup['hidden'] = ''
         signin.insert_after(signup)
+        # Sign up starts with "How will you use NeighbrHub?"; each of its three
+        # cards opens a different form. The forms are kept as templates and
+        # pages/auth.js swaps one in (they share some field ids, so only one
+        # may be on the page at a time).
+        flow_file = os.path.join(cap, 'signup-flow.json')
+        if os.path.exists(flow_file):
+            flow = json.load(open(flow_file))
+            panel = signup.find(attrs={'role': 'tabpanel', 'data-state': 'active'})
+            for k, card in enumerate(panel.find_all('button')[:3]):
+                card['data-signup-choice'] = ('person', 'volunteer', 'organization')[k]
+            for kind in ('person', 'volunteer', 'organization'):
+                step = BeautifulSoup(flow['paths'][kind]['panel'], 'html.parser').find(attrs={'role': 'tabpanel'})
+                holder = soup.new_tag('template')
+                holder['data-signup-step'] = kind
+                for node in list(step.contents):
+                    holder.append(node)
+                signup.append(holder)
         # The "Account recovery" dialog (Forgot password? and Resend it here).
         dlg = [h for h in au['forgot'] if 'role="dialog"' in h][0]
         add_template(soup, root, 'data-recovery-dialog', '', dlg)
@@ -317,6 +334,18 @@ def handlers(cap, imp):
     def extras(soup, root, prefix):
         return ['pages/extras.js']
 
+    def volunteer(soup, root, prefix):
+        # Volunteer Opportunities: the Filters button opens a panel of filters
+        # under the search box (kept as a template for pages/volunteer.js).
+        vu = json.load(open(os.path.join(cap, 'volunteer-ui.json')))
+        after = BeautifulSoup(vu['after'], 'html.parser')
+        panel = [d for d in after.find_all('div') if {'bg-muted/50', 'border', 'rounded-lg', 'p-4', 'mb-6'} <= set(d.get('class', []))][0]
+        for b in root.find_all('button'):
+            if b.get_text(strip=True) == 'Filters':
+                b['data-volunteer-filters'] = ''
+        add_template(soup, root.find('main') or root, 'data-volunteer-filter-panel', '', str(panel))
+        return ['pages/volunteer.js']
+
     out = {
         '/': home,
         '/legal': legal,
@@ -326,6 +355,7 @@ def handlers(cap, imp):
         '/partners': partners,
         '/testimonials': extras,
         '/interno/coming-soon': extras,
+        '/volunteer': volunteer,
     }
     for slug in ('ashbury-5k', 'aurora-farmers-market', 'cavalcade-of-planes', 'labor-day-parade', 'naperville-childrens-business-fair'):
         out['/community-engagement/' + slug] = event

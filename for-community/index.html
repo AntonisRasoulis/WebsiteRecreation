@@ -6,10 +6,10 @@
       name="viewport"
       content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes, viewport-fit=cover"
     />
-    <title>Coming Soon | NeighbrHub</title>
+    <title>For Community Organizations | NeighbrHub</title>
     <meta
       name="description"
-      content="This feature is coming soon to NeighbrHub. Check back for new ways to connect with your neighborhood."
+      content="Post community jobs, coordinate volunteers, and engage your neighborhood through NeighbrHub's verified platform for nonprofits and community groups."
     />
     <!-- A copy of neighbrhub.com for trying out design changes: keep it out of search engines. -->
     <meta name="robots" content="noindex, nofollow" />
@@ -35,90 +35,802 @@
   </head>
   <body data-page="for-community">
     <div id="root">
-      <div class="min-h-screen flex flex-col bg-background">
+      <div class="min-h-screen flex flex-col bg-gradient-to-b from-background to-muted/20">
         <site-header active="none"></site-header>
-        <main class="w-full px-4 sm:px-6 lg:px-10 xl:px-12 flex-1 py-16 flex items-center justify-center">
-          <div
-            class="rounded-xl border bg-card text-card-foreground shadow-sm hover:shadow-md transition-shadow max-w-lg w-full text-center"
-          >
-            <div class="flex flex-col p-6 space-y-4">
-              <div class="mx-auto bg-primary/10 p-4 rounded-full w-fit">
-                <svg
-                  class="lucide lucide-sparkles h-12 w-12 text-primary"
-                  fill="none"
-                  height="24"
-                  stroke="currentColor"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                  stroke-width="2"
-                  viewbox="0 0 24 24"
-                  width="24"
-                  xmlns="http://www.w3.org/2000/svg"
-                >
-                  <path
-                    d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"
-                  ></path>
-                  <path d="M20 3v4"></path>
-                  <path d="M22 5h-4"></path>
-                  <path d="M4 17v2"></path>
-                  <path d="M5 18H3"></path>
-                </svg>
-              </div>
-              <h3 class="font-semibold tracking-tight text-3xl">Community Jobs</h3>
-              <p class="text-muted-foreground text-base">
-                Soon, verified organizations like HOAs, schools, and nonprofits will be able to post community work
-                opportunities. Local residents can sign up to help and earn money while strengthening their community.
-              </p>
+        <main class="w-full px-4 sm:px-6 lg:px-10 xl:px-12 flex-grow py-8 md:py-12">
+          <section class="relative flex items-center justify-center min-h-[400px] md:min-h-[480px] py-20 md:py-28">
+            <div class="absolute inset-0">
+              <picture
+                ><img
+                  alt=""
+                  class="w-full h-full object-cover object-[50%_30%]"
+                  decoding="async"
+                  fetchpriority="high"
+                  height="1080"
+                  loading="eager"
+                  src="../assets/img/hero-teamwork.jpg"
+                  width="1920"
+              /></picture>
+              <div class="absolute inset-0 bg-scrim/55"></div>
             </div>
-            <div class="p-6 pt-0 space-y-6">
-              <div class="bg-muted/50 rounded-lg p-4">
-                <div class="flex items-center justify-center gap-2 text-muted-foreground">
-                  <svg
-                    class="lucide lucide-bell h-5 w-5"
-                    fill="none"
-                    height="24"
-                    stroke="currentColor"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                    stroke-width="2"
-                    viewbox="0 0 24 24"
-                    width="24"
-                    xmlns="http://www.w3.org/2000/svg"
-                  >
-                    <path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"></path>
-                    <path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"></path></svg
-                  ><span>Want to be notified when this launches?</span>
+            <div class="relative z-10 text-center px-4 max-w-4xl mx-auto w-full">
+              <div>
+                <h1 class="font-bold text-on-media leading-[1.08] text-4xl md:text-5xl lg:text-6xl mb-6">
+                  Recruit Verified Volunteers and Organize Community Work
+                </h1>
+                <div class="text-on-media/80 max-w-2xl leading-relaxed mx-auto text-lg mb-10">
+                  <p>
+                    For HOAs, PTAs/PTOs, booster clubs, nonprofits, youth organizations, and city programs looking to
+                    organize community work efforts.
+                  </p>
                 </div>
-                <p class="text-sm text-muted-foreground mt-2">Check back soon or contact us to learn more!</p>
-              </div>
-              <div class="flex flex-col sm:flex-row gap-3 justify-center">
-                <button
-                  class="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-xl text-sm font-medium ring-offset-background transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 active:scale-[0.97] border border-input bg-background hover:bg-accent hover:text-accent-foreground h-10 px-4 py-2"
-                  data-href="../browse-skills-marketing/index.html"
-                >
-                  <svg
-                    class="lucide lucide-arrow-left h-4 w-4 mr-2"
-                    fill="none"
-                    height="24"
-                    stroke="currentColor"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                    stroke-width="2"
-                    viewbox="0 0 24 24"
-                    width="24"
-                    xmlns="http://www.w3.org/2000/svg"
+                <a href="../auth/index.html?redirect=%2Forganization%2Fsignup"
+                  ><button
+                    class="inline-flex items-center justify-center gap-2 whitespace-nowrap font-medium ring-offset-background transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 active:scale-[0.97] bg-primary text-primary-foreground hover:bg-primary/90 h-11 rounded-md text-base px-10 py-6"
+                    data-href="../auth/index.html?redirect=%2Forganization%2Fsignup"
                   >
-                    <path d="m12 19-7-7 7-7"></path>
-                    <path d="M19 12H5"></path></svg
-                  >Go Back</button
-                ><button
-                  class="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-xl text-sm font-medium ring-offset-background transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 active:scale-[0.97] bg-primary text-primary-foreground hover:bg-primary/90 h-10 px-4 py-2"
-                  data-href="../index.html"
+                    Register Your Organization
+                  </button></a
                 >
-                  Return Home
-                </button>
+                <div class="mt-8">
+                  <div class="flex items-center justify-center gap-3 mb-4">
+                    <div
+                      class="inline-flex items-center rounded-full border font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 border-transparent bg-secondary text-secondary-foreground hover:bg-secondary/80 text-lg px-4 py-1"
+                    >
+                      Free to register
+                    </div>
+                    <div
+                      class="inline-flex items-center rounded-full border font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 text-foreground text-sm px-3 py-1"
+                    >
+                      Paid community jobs coming soon
+                    </div>
+                  </div>
+                </div>
               </div>
             </div>
+          </section>
+          <div
+            class="transition-all ease-out opacity-0 translate-y-6 blur-[2px]"
+            data-reveal=""
+            style="transition-duration: 600ms; transition-delay: 0ms"
+          >
+            <section class="mb-20">
+              <h2 class="text-3xl md:text-4xl font-bold text-center mb-12">Why Partner with NeighbrHub?</h2>
+              <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div
+                  class="transition-all ease-out opacity-0 translate-y-6 blur-[2px]"
+                  data-reveal=""
+                  style="transition-duration: 600ms; transition-delay: 0ms"
+                >
+                  <div
+                    class="rounded-xl bg-card text-card-foreground shadow-sm border hover:shadow-md hover:-translate-y-1 transition-all duration-300"
+                  >
+                    <div class="flex flex-col space-y-1.5 p-6">
+                      <div class="w-12 h-12 rounded-xl bg-tile-brand flex items-center justify-center mb-4">
+                        <svg
+                          class="lucide lucide-shield w-6 h-6 text-tile-brand-foreground"
+                          fill="none"
+                          height="24"
+                          stroke="currentColor"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                          stroke-width="2"
+                          viewbox="0 0 24 24"
+                          width="24"
+                          xmlns="http://www.w3.org/2000/svg"
+                        >
+                          <path
+                            d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"
+                          ></path>
+                        </svg>
+                      </div>
+                      <h3 class="font-semibold tracking-tight text-xl">Community Safety</h3>
+                    </div>
+                    <div class="p-6 pt-0">
+                      <p class="text-muted-foreground text-base leading-relaxed">
+                        Verified users, parental controls for youth participants, logged messaging, and escrow.
+                      </p>
+                    </div>
+                  </div>
+                </div>
+                <div
+                  class="transition-all ease-out opacity-0 translate-y-6 blur-[2px]"
+                  data-reveal=""
+                  style="transition-duration: 600ms; transition-delay: 70ms"
+                >
+                  <div
+                    class="rounded-xl bg-card text-card-foreground shadow-sm border hover:shadow-md hover:-translate-y-1 transition-all duration-300"
+                  >
+                    <div class="flex flex-col space-y-1.5 p-6">
+                      <div class="w-12 h-12 rounded-xl bg-tile-sage flex items-center justify-center mb-4">
+                        <svg
+                          class="lucide lucide-users w-6 h-6 text-tile-sage-foreground"
+                          fill="none"
+                          height="24"
+                          stroke="currentColor"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                          stroke-width="2"
+                          viewbox="0 0 24 24"
+                          width="24"
+                          xmlns="http://www.w3.org/2000/svg"
+                        >
+                          <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path>
+                          <circle cx="9" cy="7" r="4"></circle>
+                          <path d="M22 21v-2a4 4 0 0 0-3-3.87"></path>
+                          <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                        </svg>
+                      </div>
+                      <h3 class="font-semibold tracking-tight text-xl">Organized Liquidity</h3>
+                    </div>
+                    <div class="p-6 pt-0">
+                      <p class="text-muted-foreground text-base leading-relaxed">
+                        Post Group Jobs (events, seasonal chores, block cleanups) with rosters and auto split-pay.
+                      </p>
+                    </div>
+                  </div>
+                </div>
+                <div
+                  class="transition-all ease-out opacity-0 translate-y-6 blur-[2px]"
+                  data-reveal=""
+                  style="transition-duration: 600ms; transition-delay: 140ms"
+                >
+                  <div
+                    class="rounded-xl bg-card text-card-foreground shadow-sm border hover:shadow-md hover:-translate-y-1 transition-all duration-300"
+                  >
+                    <div class="flex flex-col space-y-1.5 p-6">
+                      <div class="w-12 h-12 rounded-xl bg-tile-neutral flex items-center justify-center mb-4">
+                        <svg
+                          class="lucide lucide-trending-up w-6 h-6 text-tile-neutral-foreground"
+                          fill="none"
+                          height="24"
+                          stroke="currentColor"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                          stroke-width="2"
+                          viewbox="0 0 24 24"
+                          width="24"
+                          xmlns="http://www.w3.org/2000/svg"
+                        >
+                          <polyline points="22 7 13.5 15.5 8.5 10.5 2 17"></polyline>
+                          <polyline points="16 7 22 7 22 13"></polyline>
+                        </svg>
+                      </div>
+                      <h3 class="font-semibold tracking-tight text-xl">Local Economy Boost</h3>
+                    </div>
+                    <div class="p-6 pt-0">
+                      <p class="text-muted-foreground text-base leading-relaxed">
+                        Keep dollars and work opportunities inside your neighborhood.
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </section>
+          </div>
+          <div
+            class="transition-all ease-out opacity-0 translate-y-6 blur-[2px]"
+            data-reveal=""
+            style="transition-duration: 600ms; transition-delay: 0ms"
+          >
+            <section class="mb-10">
+              <h2 class="text-3xl md:text-4xl font-bold text-center mb-8">Partner Use Cases</h2>
+              <div class="grid md:grid-cols-2 gap-6">
+                <div class="rounded-xl bg-card text-card-foreground shadow-sm border hover:shadow-md transition-all">
+                  <div class="flex flex-col space-y-1.5 p-6">
+                    <div class="flex items-center gap-3 mb-2">
+                      <div class="w-10 h-10 rounded-lg bg-tile-brand flex items-center justify-center">
+                        <svg
+                          class="lucide lucide-calendar w-5 h-5 text-tile-brand-foreground"
+                          fill="none"
+                          height="24"
+                          stroke="currentColor"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                          stroke-width="2"
+                          viewbox="0 0 24 24"
+                          width="24"
+                          xmlns="http://www.w3.org/2000/svg"
+                        >
+                          <path d="M8 2v4"></path>
+                          <path d="M16 2v4"></path>
+                          <rect height="18" rx="2" width="18" x="3" y="4"></rect>
+                          <path d="M3 10h18"></path>
+                        </svg>
+                      </div>
+                      <h3 class="font-semibold tracking-tight text-xl">Seasonal Rounds</h3>
+                    </div>
+                  </div>
+                  <div class="p-6 pt-0">
+                    <ul class="space-y-2">
+                      <li class="flex items-start gap-2">
+                        <svg
+                          class="lucide lucide-check w-4 h-4 text-primary mt-0.5 flex-shrink-0"
+                          fill="none"
+                          height="24"
+                          stroke="currentColor"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                          stroke-width="2"
+                          viewbox="0 0 24 24"
+                          width="24"
+                          xmlns="http://www.w3.org/2000/svg"
+                        >
+                          <path d="M20 6 9 17l-5-5"></path></svg
+                        ><span class="text-sm">Leaf raking</span>
+                      </li>
+                      <li class="flex items-start gap-2">
+                        <svg
+                          class="lucide lucide-check w-4 h-4 text-primary mt-0.5 flex-shrink-0"
+                          fill="none"
+                          height="24"
+                          stroke="currentColor"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                          stroke-width="2"
+                          viewbox="0 0 24 24"
+                          width="24"
+                          xmlns="http://www.w3.org/2000/svg"
+                        >
+                          <path d="M20 6 9 17l-5-5"></path></svg
+                        ><span class="text-sm">Snow shoveling</span>
+                      </li>
+                      <li class="flex items-start gap-2">
+                        <svg
+                          class="lucide lucide-check w-4 h-4 text-primary mt-0.5 flex-shrink-0"
+                          fill="none"
+                          height="24"
+                          stroke="currentColor"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                          stroke-width="2"
+                          viewbox="0 0 24 24"
+                          width="24"
+                          xmlns="http://www.w3.org/2000/svg"
+                        >
+                          <path d="M20 6 9 17l-5-5"></path></svg
+                        ><span class="text-sm">Spring clean-up</span>
+                      </li>
+                      <li class="flex items-start gap-2">
+                        <svg
+                          class="lucide lucide-check w-4 h-4 text-primary mt-0.5 flex-shrink-0"
+                          fill="none"
+                          height="24"
+                          stroke="currentColor"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                          stroke-width="2"
+                          viewbox="0 0 24 24"
+                          width="24"
+                          xmlns="http://www.w3.org/2000/svg"
+                        >
+                          <path d="M20 6 9 17l-5-5"></path></svg
+                        ><span class="text-sm">Holiday decoration setup</span>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+                <div class="rounded-xl bg-card text-card-foreground shadow-sm border hover:shadow-md transition-all">
+                  <div class="flex flex-col space-y-1.5 p-6">
+                    <div class="flex items-center gap-3 mb-2">
+                      <div class="w-10 h-10 rounded-lg bg-tile-sage flex items-center justify-center">
+                        <svg
+                          class="lucide lucide-users w-5 h-5 text-tile-sage-foreground"
+                          fill="none"
+                          height="24"
+                          stroke="currentColor"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                          stroke-width="2"
+                          viewbox="0 0 24 24"
+                          width="24"
+                          xmlns="http://www.w3.org/2000/svg"
+                        >
+                          <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path>
+                          <circle cx="9" cy="7" r="4"></circle>
+                          <path d="M22 21v-2a4 4 0 0 0-3-3.87"></path>
+                          <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                        </svg>
+                      </div>
+                      <h3 class="font-semibold tracking-tight text-xl">Event Staffing</h3>
+                    </div>
+                  </div>
+                  <div class="p-6 pt-0">
+                    <ul class="space-y-2">
+                      <li class="flex items-start gap-2">
+                        <svg
+                          class="lucide lucide-check w-4 h-4 text-primary mt-0.5 flex-shrink-0"
+                          fill="none"
+                          height="24"
+                          stroke="currentColor"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                          stroke-width="2"
+                          viewbox="0 0 24 24"
+                          width="24"
+                          xmlns="http://www.w3.org/2000/svg"
+                        >
+                          <path d="M20 6 9 17l-5-5"></path></svg
+                        ><span class="text-sm">Set-up/tear-down</span>
+                      </li>
+                      <li class="flex items-start gap-2">
+                        <svg
+                          class="lucide lucide-check w-4 h-4 text-primary mt-0.5 flex-shrink-0"
+                          fill="none"
+                          height="24"
+                          stroke="currentColor"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                          stroke-width="2"
+                          viewbox="0 0 24 24"
+                          width="24"
+                          xmlns="http://www.w3.org/2000/svg"
+                        >
+                          <path d="M20 6 9 17l-5-5"></path></svg
+                        ><span class="text-sm">Parking assistance</span>
+                      </li>
+                      <li class="flex items-start gap-2">
+                        <svg
+                          class="lucide lucide-check w-4 h-4 text-primary mt-0.5 flex-shrink-0"
+                          fill="none"
+                          height="24"
+                          stroke="currentColor"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                          stroke-width="2"
+                          viewbox="0 0 24 24"
+                          width="24"
+                          xmlns="http://www.w3.org/2000/svg"
+                        >
+                          <path d="M20 6 9 17l-5-5"></path></svg
+                        ><span class="text-sm">Concessions</span>
+                      </li>
+                      <li class="flex items-start gap-2">
+                        <svg
+                          class="lucide lucide-check w-4 h-4 text-primary mt-0.5 flex-shrink-0"
+                          fill="none"
+                          height="24"
+                          stroke="currentColor"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                          stroke-width="2"
+                          viewbox="0 0 24 24"
+                          width="24"
+                          xmlns="http://www.w3.org/2000/svg"
+                        >
+                          <path d="M20 6 9 17l-5-5"></path></svg
+                        ><span class="text-sm">Registration help</span>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+                <div class="rounded-xl bg-card text-card-foreground shadow-sm border hover:shadow-md transition-all">
+                  <div class="flex flex-col space-y-1.5 p-6">
+                    <div class="flex items-center gap-3 mb-2">
+                      <div class="w-10 h-10 rounded-lg bg-tile-neutral flex items-center justify-center">
+                        <svg
+                          class="lucide lucide-target w-5 h-5 text-tile-neutral-foreground"
+                          fill="none"
+                          height="24"
+                          stroke="currentColor"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                          stroke-width="2"
+                          viewbox="0 0 24 24"
+                          width="24"
+                          xmlns="http://www.w3.org/2000/svg"
+                        >
+                          <circle cx="12" cy="12" r="10"></circle>
+                          <circle cx="12" cy="12" r="6"></circle>
+                          <circle cx="12" cy="12" r="2"></circle>
+                        </svg>
+                      </div>
+                      <h3 class="font-semibold tracking-tight text-xl">Household-Aid Drives</h3>
+                    </div>
+                  </div>
+                  <div class="p-6 pt-0">
+                    <ul class="space-y-2">
+                      <li class="flex items-start gap-2">
+                        <svg
+                          class="lucide lucide-check w-4 h-4 text-primary mt-0.5 flex-shrink-0"
+                          fill="none"
+                          height="24"
+                          stroke="currentColor"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                          stroke-width="2"
+                          viewbox="0 0 24 24"
+                          width="24"
+                          xmlns="http://www.w3.org/2000/svg"
+                        >
+                          <path d="M20 6 9 17l-5-5"></path></svg
+                        ><span class="text-sm">Seniors support</span>
+                      </li>
+                      <li class="flex items-start gap-2">
+                        <svg
+                          class="lucide lucide-check w-4 h-4 text-primary mt-0.5 flex-shrink-0"
+                          fill="none"
+                          height="24"
+                          stroke="currentColor"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                          stroke-width="2"
+                          viewbox="0 0 24 24"
+                          width="24"
+                          xmlns="http://www.w3.org/2000/svg"
+                        >
+                          <path d="M20 6 9 17l-5-5"></path></svg
+                        ><span class="text-sm">New parents help</span>
+                      </li>
+                      <li class="flex items-start gap-2">
+                        <svg
+                          class="lucide lucide-check w-4 h-4 text-primary mt-0.5 flex-shrink-0"
+                          fill="none"
+                          height="24"
+                          stroke="currentColor"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                          stroke-width="2"
+                          viewbox="0 0 24 24"
+                          width="24"
+                          xmlns="http://www.w3.org/2000/svg"
+                        >
+                          <path d="M20 6 9 17l-5-5"></path></svg
+                        ><span class="text-sm">Disability assistance</span>
+                      </li>
+                      <li class="flex items-start gap-2">
+                        <svg
+                          class="lucide lucide-check w-4 h-4 text-primary mt-0.5 flex-shrink-0"
+                          fill="none"
+                          height="24"
+                          stroke="currentColor"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                          stroke-width="2"
+                          viewbox="0 0 24 24"
+                          width="24"
+                          xmlns="http://www.w3.org/2000/svg"
+                        >
+                          <path d="M20 6 9 17l-5-5"></path></svg
+                        ><span class="text-sm">Community service</span>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+                <div class="rounded-xl bg-card text-card-foreground shadow-sm border hover:shadow-md transition-all">
+                  <div class="flex flex-col space-y-1.5 p-6">
+                    <div class="flex items-center gap-3 mb-2">
+                      <div class="w-10 h-10 rounded-lg bg-tile-brand flex items-center justify-center">
+                        <svg
+                          class="lucide lucide-trending-up w-5 h-5 text-tile-brand-foreground"
+                          fill="none"
+                          height="24"
+                          stroke="currentColor"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                          stroke-width="2"
+                          viewbox="0 0 24 24"
+                          width="24"
+                          xmlns="http://www.w3.org/2000/svg"
+                        >
+                          <polyline points="22 7 13.5 15.5 8.5 10.5 2 17"></polyline>
+                          <polyline points="16 7 22 7 22 13"></polyline>
+                        </svg>
+                      </div>
+                      <h3 class="font-semibold tracking-tight text-xl">Neighborhood Improvements</h3>
+                    </div>
+                  </div>
+                  <div class="p-6 pt-0">
+                    <ul class="space-y-2">
+                      <li class="flex items-start gap-2">
+                        <svg
+                          class="lucide lucide-check w-4 h-4 text-primary mt-0.5 flex-shrink-0"
+                          fill="none"
+                          height="24"
+                          stroke="currentColor"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                          stroke-width="2"
+                          viewbox="0 0 24 24"
+                          width="24"
+                          xmlns="http://www.w3.org/2000/svg"
+                        >
+                          <path d="M20 6 9 17l-5-5"></path></svg
+                        ><span class="text-sm">Beautification projects</span>
+                      </li>
+                      <li class="flex items-start gap-2">
+                        <svg
+                          class="lucide lucide-check w-4 h-4 text-primary mt-0.5 flex-shrink-0"
+                          fill="none"
+                          height="24"
+                          stroke="currentColor"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                          stroke-width="2"
+                          viewbox="0 0 24 24"
+                          width="24"
+                          xmlns="http://www.w3.org/2000/svg"
+                        >
+                          <path d="M20 6 9 17l-5-5"></path></svg
+                        ><span class="text-sm">Playground maintenance</span>
+                      </li>
+                      <li class="flex items-start gap-2">
+                        <svg
+                          class="lucide lucide-check w-4 h-4 text-primary mt-0.5 flex-shrink-0"
+                          fill="none"
+                          height="24"
+                          stroke="currentColor"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                          stroke-width="2"
+                          viewbox="0 0 24 24"
+                          width="24"
+                          xmlns="http://www.w3.org/2000/svg"
+                        >
+                          <path d="M20 6 9 17l-5-5"></path></svg
+                        ><span class="text-sm">Common area upkeep</span>
+                      </li>
+                      <li class="flex items-start gap-2">
+                        <svg
+                          class="lucide lucide-check w-4 h-4 text-primary mt-0.5 flex-shrink-0"
+                          fill="none"
+                          height="24"
+                          stroke="currentColor"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                          stroke-width="2"
+                          viewbox="0 0 24 24"
+                          width="24"
+                          xmlns="http://www.w3.org/2000/svg"
+                        >
+                          <path d="M20 6 9 17l-5-5"></path></svg
+                        ><span class="text-sm">Community garden work</span>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </section>
+          </div>
+          <div
+            class="transition-all ease-out opacity-0 translate-y-6 blur-[2px]"
+            data-reveal=""
+            style="transition-duration: 600ms; transition-delay: 0ms"
+          >
+            <section class="mb-20">
+              <h2 class="text-3xl md:text-4xl font-bold text-center mb-3">How Partnership Works</h2>
+              <div class="mb-8"></div>
+              <div class="relative max-w-3xl mx-auto">
+                <div class="absolute left-6 md:left-6 top-0 bottom-0 w-px bg-border hidden md:block"></div>
+                <div class="absolute left-6 top-0 bottom-0 w-px bg-border md:hidden"></div>
+                <div class="space-y-6">
+                  <div class="flex items-start gap-4 relative">
+                    <div class="w-12 h-12 rounded-xl bg-tile-brand flex items-center justify-center flex-shrink-0 z-10">
+                      <span class="text-sm font-bold text-tile-brand-foreground">1</span>
+                    </div>
+                    <div
+                      class="rounded-xl bg-card text-card-foreground shadow-sm hover:shadow-md transition-shadow flex-1 border"
+                    >
+                      <div class="flex flex-col space-y-1.5 p-6 pb-2">
+                        <h3 class="font-semibold tracking-tight text-base">Register Your Organization</h3>
+                      </div>
+                      <div class="p-6 pt-0">
+                        <p class="text-muted-foreground text-sm leading-relaxed">
+                          Tell us who you are and upload your nonprofit or organization documents.
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="flex items-start gap-4 relative">
+                    <div class="w-12 h-12 rounded-xl bg-tile-sage flex items-center justify-center flex-shrink-0 z-10">
+                      <span class="text-sm font-bold text-tile-sage-foreground">2</span>
+                    </div>
+                    <div
+                      class="rounded-xl bg-card text-card-foreground shadow-sm hover:shadow-md transition-shadow flex-1 border"
+                    >
+                      <div class="flex flex-col space-y-1.5 p-6 pb-2">
+                        <h3 class="font-semibold tracking-tight text-base">Get Verified</h3>
+                      </div>
+                      <div class="p-6 pt-0">
+                        <p class="text-muted-foreground text-sm leading-relaxed">
+                          Our team reviews your registration, usually within a couple of business days.
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="flex items-start gap-4 relative">
+                    <div
+                      class="w-12 h-12 rounded-xl bg-tile-neutral flex items-center justify-center flex-shrink-0 z-10"
+                    >
+                      <span class="text-sm font-bold text-tile-neutral-foreground">3</span>
+                    </div>
+                    <div
+                      class="rounded-xl bg-card text-card-foreground shadow-sm hover:shadow-md transition-shadow flex-1 border"
+                    >
+                      <div class="flex flex-col space-y-1.5 p-6 pb-2">
+                        <h3 class="font-semibold tracking-tight text-base">Recruit &amp; Track</h3>
+                      </div>
+                      <div class="p-6 pt-0">
+                        <p class="text-muted-foreground text-sm leading-relaxed">
+                          Post volunteer opportunities, manage rosters, and track hours and impact.
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </section>
+          </div>
+          <div
+            class="transition-all ease-out opacity-0 translate-y-6 blur-[2px]"
+            data-reveal=""
+            style="transition-duration: 600ms; transition-delay: 0ms"
+          >
+            <section class="mb-10">
+              <div
+                class="rounded-xl text-card-foreground shadow-sm hover:shadow-md transition-shadow border bg-muted/30"
+              >
+                <div class="flex flex-col space-y-1.5 p-6">
+                  <h3 class="font-semibold tracking-tight text-2xl">What's Included in the Partner Kit</h3>
+                </div>
+                <div class="p-6 pt-0">
+                  <div class="grid md:grid-cols-2 gap-4">
+                    <div class="flex items-start gap-3">
+                      <svg
+                        class="lucide lucide-check w-5 h-5 text-primary mt-0.5 flex-shrink-0"
+                        fill="none"
+                        height="24"
+                        stroke="currentColor"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        stroke-width="2"
+                        viewbox="0 0 24 24"
+                        width="24"
+                        xmlns="http://www.w3.org/2000/svg"
+                      >
+                        <path d="M20 6 9 17l-5-5"></path></svg
+                      ><span>Co-branded marketing materials and flyers</span>
+                    </div>
+                    <div class="flex items-start gap-3">
+                      <svg
+                        class="lucide lucide-check w-5 h-5 text-primary mt-0.5 flex-shrink-0"
+                        fill="none"
+                        height="24"
+                        stroke="currentColor"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        stroke-width="2"
+                        viewbox="0 0 24 24"
+                        width="24"
+                        xmlns="http://www.w3.org/2000/svg"
+                      >
+                        <path d="M20 6 9 17l-5-5"></path></svg
+                      ><span>Custom QR codes for easy sign-up</span>
+                    </div>
+                    <div class="flex items-start gap-3">
+                      <svg
+                        class="lucide lucide-check w-5 h-5 text-primary mt-0.5 flex-shrink-0"
+                        fill="none"
+                        height="24"
+                        stroke="currentColor"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        stroke-width="2"
+                        viewbox="0 0 24 24"
+                        width="24"
+                        xmlns="http://www.w3.org/2000/svg"
+                      >
+                        <path d="M20 6 9 17l-5-5"></path></svg
+                      ><span>Onboarding webinar for organizers</span>
+                    </div>
+                    <div class="flex items-start gap-3">
+                      <svg
+                        class="lucide lucide-check w-5 h-5 text-primary mt-0.5 flex-shrink-0"
+                        fill="none"
+                        height="24"
+                        stroke="currentColor"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        stroke-width="2"
+                        viewbox="0 0 24 24"
+                        width="24"
+                        xmlns="http://www.w3.org/2000/svg"
+                      >
+                        <path d="M20 6 9 17l-5-5"></path></svg
+                      ><span>Impact dashboard for tracking progress</span>
+                    </div>
+                    <div class="flex items-start gap-3">
+                      <svg
+                        class="lucide lucide-check w-5 h-5 text-primary mt-0.5 flex-shrink-0"
+                        fill="none"
+                        height="24"
+                        stroke="currentColor"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        stroke-width="2"
+                        viewbox="0 0 24 24"
+                        width="24"
+                        xmlns="http://www.w3.org/2000/svg"
+                      >
+                        <path d="M20 6 9 17l-5-5"></path></svg
+                      ><span>Group job posting templates</span>
+                    </div>
+                    <div class="flex items-start gap-3">
+                      <svg
+                        class="lucide lucide-check w-5 h-5 text-primary mt-0.5 flex-shrink-0"
+                        fill="none"
+                        height="24"
+                        stroke="currentColor"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        stroke-width="2"
+                        viewbox="0 0 24 24"
+                        width="24"
+                        xmlns="http://www.w3.org/2000/svg"
+                      >
+                        <path d="M20 6 9 17l-5-5"></path></svg
+                      ><span>Safety compliance reporting</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </section>
+          </div>
+          <div
+            class="transition-all ease-out opacity-0 translate-y-6 blur-[2px]"
+            data-reveal=""
+            style="transition-duration: 600ms; transition-delay: 0ms"
+          >
+            <section class="mb-20">
+              <div class="rounded-xl bg-card text-card-foreground shadow-sm hover:shadow-md transition-shadow border-2">
+                <div class="flex flex-col space-y-1.5 p-6">
+                  <h3 class="font-semibold tracking-tight text-2xl">Frequently Asked Questions</h3>
+                </div>
+                <div class="p-6 pt-0 space-y-6">
+                  <div>
+                    <h3 class="text-lg font-semibold mb-2">What about liability?</h3>
+                    <p class="text-muted-foreground">
+                      Providers are independent contractors. Escrow, ID verification, and policy controls reduce risk;
+                      see Terms for details. We recommend organizations review with their insurance providers.
+                    </p>
+                  </div>
+                  <div>
+                    <h3 class="text-lg font-semibold mb-2">Are background checks required?</h3>
+                    <p class="text-muted-foreground">
+                      Optional for adults; statuses display on profiles. Identity verification via Stripe is mandatory
+                      for all users.
+                    </p>
+                  </div>
+                  <div>
+                    <h3 class="text-lg font-semibold mb-2">Is there a cost to partner?</h3>
+                    <p class="text-muted-foreground">
+                      Registering your organization and posting volunteer opportunities is free today. Paid community
+                      job posting is not open yet — we'll let registered organizations know first when it launches.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </section>
+          </div>
+          <div
+            class="transition-all ease-out opacity-0 translate-y-6 blur-[2px]"
+            data-reveal=""
+            style="transition-duration: 600ms; transition-delay: 0ms"
+          >
+            <section class="text-center py-16 md:py-20 px-6 rounded-xl bg-muted/50 border">
+              <h2 class="text-3xl md:text-4xl font-bold text-foreground mb-4">Ready to Register Your Organization?</h2>
+              <p class="text-base text-muted-foreground mb-6 max-w-2xl mx-auto">
+                Join organizations across the country using NeighbrHub to build stronger, safer communities.
+              </p>
+              <a href="../auth/index.html?redirect=%2Forganization%2Fsignup"
+                ><button
+                  class="inline-flex items-center justify-center gap-2 whitespace-nowrap font-medium ring-offset-background transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 active:scale-[0.97] bg-primary text-primary-foreground hover:bg-primary/90 h-11 rounded-md text-base px-8"
+                  data-href="../auth/index.html?redirect=%2Forganization%2Fsignup"
+                >
+                  Register Your Organization
+                </button></a
+              >
+            </section>
           </div>
         </main>
         <site-footer></site-footer>

@@ -74,7 +74,7 @@ def header_html():
     for el in soup.find_all(class_='nav-mega-tab'):
         if el.name == 'a' and el.get('href') == '/':
             el['data-nav'] = 'home'
-        elif el.get('aria-label') == 'Jobs':
+        elif (el.get('aria-label') or '').startswith('Jobs'):  # "Jobs & Volunteering"
             el['data-nav'] = 'jobs'
             el['data-menu'] = 'jobs'
     for b in soup.find_all('button'):
@@ -92,7 +92,7 @@ def header_html():
             # Orange only on the homepage; the "+" button is always orange.
             el['class'] = cls.replace(ACTIVE, INACTIVE).split()
             el['data-nav'] = 'home'
-        if lab == 'Jobs':
+        if lab.startswith('Jobs'):
             el['data-nav'] = 'jobs'
             el['data-menu'] = 'jobs-mobile'
     for b in soup.find_all(attrs={'data-state': True}):

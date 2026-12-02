@@ -32,17 +32,100 @@
     <script src="../assets/js/theme.js"></script>
     <script src="../assets/js/layout.js"></script>
     <script src="../assets/js/site.js" defer></script>
+    <script src="../assets/js/pages/volunteer.js" defer></script>
   </head>
   <body data-page="volunteer">
     <div id="root">
-      <div class="flex min-h-screen flex-col bg-background">
+      <div class="min-h-screen bg-gradient-subtle">
         <site-header active="jobs"></site-header>
-        <main class="container mx-auto flex flex-1 items-center justify-center px-4 py-16">
-          <div class="max-w-lg text-center" data-testid="module-paused">
-            <span class="mx-auto mb-6 flex h-14 w-14 items-center justify-center rounded-full bg-tile-brand"
-              ><svg
-                aria-hidden="true"
-                class="lucide lucide-circle-pause h-7 w-7 text-tile-brand-foreground"
+        <main class="pb-20 md:pb-0">
+          <div class="w-full px-4 sm:px-6 lg:px-10 xl:px-12 py-4 md:py-6">
+            <div class="mb-4 rounded-xl border border-border bg-muted/40 shadow-sm">
+              <div class="flex flex-col md:flex-row md:items-center justify-between gap-3 px-4 py-3 md:px-5 md:py-4">
+                <div class="min-w-0">
+                  <h1 class="text-2xl md:text-3xl font-bold leading-tight tracking-tight">Volunteer Opportunities</h1>
+                  <p class="text-sm text-muted-foreground mt-0.5">
+                    Find meaningful ways to give back to your community
+                  </p>
+                </div>
+                <div class="flex items-center gap-2 flex-wrap">
+                  <button
+                    class="inline-flex items-center justify-center gap-2 whitespace-nowrap text-sm font-medium ring-offset-background transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 active:scale-[0.97] bg-primary text-primary-foreground hover:bg-primary/90 rounded-md px-3 h-9"
+                    data-href="../auth/index.html?redirect=/volunteer"
+                  >
+                    Sign in to volunteer
+                  </button>
+                </div>
+              </div>
+            </div>
+            <div
+              class="mb-4 rounded-lg border border-border bg-card p-4 flex flex-col sm:flex-row sm:items-center gap-3"
+            >
+              <p class="text-sm text-muted-foreground flex-1">
+                Browse freely. Create a free account to sign up for an opportunity, track your hours, and earn verified
+                certificates.
+              </p>
+              <div class="flex gap-2">
+                <button
+                  class="inline-flex items-center justify-center gap-2 whitespace-nowrap text-sm font-medium ring-offset-background transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 active:scale-[0.97] bg-primary text-primary-foreground hover:bg-primary/90 h-9 rounded-md px-3"
+                  data-href="../auth/index.html?redirect=/volunteer"
+                >
+                  Create free account</button
+                ><a href="../volunteer-marketing/index.html"
+                  ><button
+                    class="inline-flex items-center justify-center gap-2 whitespace-nowrap text-sm font-medium ring-offset-background transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 active:scale-[0.97] border border-input bg-background hover:bg-accent hover:text-accent-foreground h-9 rounded-md px-3"
+                    data-href="../volunteer-marketing/index.html"
+                  >
+                    How it works
+                  </button></a
+                >
+              </div>
+            </div>
+            <div class="flex items-center gap-3 mb-4">
+              <div class="relative flex-1 max-w-md">
+                <svg
+                  class="lucide lucide-search absolute left-3 top-1/2 -translate-y-1/2 h-4 w-4 text-muted-foreground"
+                  fill="none"
+                  height="24"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  viewbox="0 0 24 24"
+                  width="24"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <circle cx="11" cy="11" r="8"></circle>
+                  <path d="m21 21-4.3-4.3"></path></svg
+                ><input
+                  class="flex h-10 w-full rounded-md border border-input bg-background px-3 py-2 text-base ring-offset-background file:border-0 file:bg-transparent file:text-sm file:font-medium file:text-foreground placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50 md:text-sm pl-9"
+                  placeholder="Search opportunities..."
+                  value=""
+                />
+              </div>
+              <button
+                class="inline-flex items-center justify-center whitespace-nowrap text-sm font-medium ring-offset-background transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 active:scale-[0.97] border border-input bg-background hover:bg-accent hover:text-accent-foreground h-9 rounded-md px-3 gap-2"
+                data-volunteer-filters=""
+              >
+                <svg
+                  class="lucide lucide-filter h-4 w-4"
+                  fill="none"
+                  height="24"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  viewbox="0 0 24 24"
+                  width="24"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <polygon points="22 3 2 3 10 12.46 10 19 14 21 14 12.46 22 3"></polygon></svg
+                ><span class="hidden sm:inline">Filters</span>
+              </button>
+            </div>
+            <div class="text-center py-16 space-y-3">
+              <svg
+                class="lucide lucide-heart h-12 w-12 mx-auto text-muted-foreground/50"
                 fill="none"
                 height="24"
                 stroke="currentColor"
@@ -53,31 +136,114 @@
                 width="24"
                 xmlns="http://www.w3.org/2000/svg"
               >
-                <circle cx="12" cy="12" r="10"></circle>
-                <line x1="10" x2="10" y1="15" y2="9"></line>
-                <line x1="14" x2="14" y1="15" y2="9"></line></svg
-            ></span>
-            <h1 class="text-3xl md:text-4xl font-bold text-foreground">Volunteering is getting a refresh</h1>
-            <p class="mt-4 text-lg text-muted-foreground">
-              We're redesigning volunteer events to make them easier for neighbors and organizers. Your past events,
-              hours and certificates are safe, and we'll be back soon.
-            </p>
-            <div class="mt-8 flex flex-col justify-center gap-3 sm:flex-row">
-              <a
-                class="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-xl text-sm font-medium ring-offset-background transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 active:scale-[0.97] bg-primary text-primary-foreground hover:bg-primary/90 h-10 px-4 py-2"
-                href="../index.html"
-                >Go to home</a
-              ><a
-                class="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-xl text-sm font-medium ring-offset-background transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 active:scale-[0.97] border border-input bg-background hover:bg-accent hover:text-accent-foreground h-10 px-4 py-2"
-                href="../search/index.html"
-                >Browse local jobs</a
-              >
+                <path
+                  d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"
+                ></path>
+              </svg>
+              <h2 class="text-xl font-semibold">No opportunities found</h2>
+              <p class="text-muted-foreground">Check back soon for new volunteer events!</p>
             </div>
-            <p class="mt-6 text-sm text-muted-foreground">
-              Questions? Email
-              <a class="text-primary underline" href="mailto:support@neighbrhub.com">support@neighbrhub.com</a>.
-            </p>
           </div>
+          <template data-volunteer-filter-panel=""
+            ><div class="bg-muted/50 border rounded-lg p-4 mb-6 space-y-4">
+              <div class="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+                <div class="space-y-1.5">
+                  <label class="text-xs font-medium text-muted-foreground">Category</label
+                  ><button
+                    aria-autocomplete="none"
+                    aria-expanded="false"
+                    class="flex h-10 w-full items-center justify-between rounded-lg border border-input bg-background px-3 py-2 text-sm ring-offset-background shadow-sm transition-colors hover:bg-muted/50 placeholder:text-muted-foreground focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50 [&amp;&gt;span]:line-clamp-1"
+                    data-state="closed"
+                    dir="ltr"
+                    role="combobox"
+                    type="button"
+                  >
+                    <span style="pointer-events: none">All categories</span
+                    ><svg
+                      aria-hidden="true"
+                      class="lucide lucide-chevron-down h-4 w-4 opacity-50 transition-transform duration-200"
+                      fill="none"
+                      height="24"
+                      stroke="currentColor"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="2"
+                      viewbox="0 0 24 24"
+                      width="24"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path d="m6 9 6 6 6-6"></path>
+                    </svg>
+                  </button>
+                </div>
+                <div class="space-y-1.5 sm:col-span-2 lg:col-span-1">
+                  <label class="flex items-center gap-2 text-sm cursor-pointer"
+                    ><input class="rounded border-border" type="checkbox" /><span class="text-muted-foreground"
+                      >Only show opportunities near me</span
+                    ></label
+                  >
+                </div>
+                <div class="space-y-1.5">
+                  <label class="text-xs font-medium text-muted-foreground">When</label
+                  ><button
+                    aria-autocomplete="none"
+                    aria-expanded="false"
+                    class="flex h-10 w-full items-center justify-between rounded-lg border border-input bg-background px-3 py-2 text-sm ring-offset-background shadow-sm transition-colors hover:bg-muted/50 placeholder:text-muted-foreground focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50 [&amp;&gt;span]:line-clamp-1"
+                    data-state="closed"
+                    dir="ltr"
+                    role="combobox"
+                    type="button"
+                  >
+                    <span style="pointer-events: none">Any time</span
+                    ><svg
+                      aria-hidden="true"
+                      class="lucide lucide-chevron-down h-4 w-4 opacity-50 transition-transform duration-200"
+                      fill="none"
+                      height="24"
+                      stroke="currentColor"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="2"
+                      viewbox="0 0 24 24"
+                      width="24"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path d="m6 9 6 6 6-6"></path>
+                    </svg>
+                  </button>
+                </div>
+                <div class="space-y-1.5">
+                  <label class="text-xs font-medium text-muted-foreground">Sort by</label
+                  ><button
+                    aria-autocomplete="none"
+                    aria-expanded="false"
+                    class="flex h-10 w-full items-center justify-between rounded-lg border border-input bg-background px-3 py-2 text-sm ring-offset-background shadow-sm transition-colors hover:bg-muted/50 placeholder:text-muted-foreground focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50 [&amp;&gt;span]:line-clamp-1"
+                    data-state="closed"
+                    dir="ltr"
+                    role="combobox"
+                    type="button"
+                  >
+                    <span style="pointer-events: none">Date (soonest)</span
+                    ><svg
+                      aria-hidden="true"
+                      class="lucide lucide-chevron-down h-4 w-4 opacity-50 transition-transform duration-200"
+                      fill="none"
+                      height="24"
+                      stroke="currentColor"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="2"
+                      viewbox="0 0 24 24"
+                      width="24"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path d="m6 9 6 6 6-6"></path>
+                    </svg>
+                  </button>
+                </div>
+              </div>
+              <div class="flex items-center justify-between"></div></div
+          ></template>
         </main>
         <site-footer></site-footer>
       </div>
