@@ -136,7 +136,7 @@
   backdrop-filter: blur(6px);
   box-shadow: 0 10px 40px rgba(0, 0, 0, 0.18);
 }
-.nh-strip-slogan p {
+.nh-strip-slogan h1 {
   margin: 0;
   white-space: nowrap;
 }
@@ -144,8 +144,33 @@
   .nh-strip-slogan {
     padding: 14px 18px;
   }
-  .nh-strip-slogan p {
+  .nh-strip-slogan h1 {
     font-size: 1.6rem;
     white-space: normal;
   }
+}
+
+/* Sign in / Sign up: the launch offers as a small note under the card's
+   heading (they used to be two big banners on the homepage). */
+.nh-offers {
+  margin: 12px 0 0;
+  padding: 10px 12px;
+  list-style: none;
+  border: 1px solid hsl(var(--primary) / 0.2);
+  border-radius: 0.75rem;
+  background: hsl(var(--primary) / 0.05);
+  font-size: 12px;
+  line-height: 1.45;
+  color: hsl(var(--muted-foreground));
+}
+.nh-offers li {
+  display: flex;
+  gap: 8px;
+}
+.nh-offers li + li {
+  margin-top: 6px;
+}
+.nh-offers strong {
+  color: hsl(var(--foreground));
+  font-weight: 600;
 }
