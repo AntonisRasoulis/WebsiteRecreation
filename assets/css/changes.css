@@ -5,3 +5,112 @@
  * mockup.css, so anything written here wins. Keeping changes in one place makes
  * it easy to show "before" (empty this file) and "after".
  */
+
+/* ------------------------------------------------------------------
+ * Homepage: "NeighbrHub in the Community" (index.html, under the promo
+ * banners). Three rows of event photos sliding right to left, each at
+ * its own pace. Each row's photos are listed twice and the row moves
+ * by exactly half its length, so the loop never jumps.
+ * ------------------------------------------------------------------ */
+.nh-strip {
+  overflow: hidden;
+}
+.nh-strip-row {
+  overflow: hidden;
+  margin-bottom: 12px;
+  /* Soft fade at both ends so photos slide in and out gently. */
+  -webkit-mask-image: linear-gradient(to right, transparent, #000 6%, #000 94%, transparent);
+  mask-image: linear-gradient(to right, transparent, #000 6%, #000 94%, transparent);
+}
+.nh-strip-row:last-child {
+  margin-bottom: 0;
+}
+.nh-strip-track {
+  display: flex;
+  width: max-content;
+  animation: nh-strip-slide 70s linear infinite;
+}
+/* Rows move at slightly different speeds so they don't line up. */
+.nh-strip-row-2 .nh-strip-track {
+  animation-duration: 85s;
+  animation-delay: -20s;
+}
+.nh-strip-row-3 .nh-strip-track {
+  animation-duration: 60s;
+  animation-delay: -35s;
+}
+/* The second copy of a row joins the same line of photos. */
+.nh-strip-copy {
+  display: contents;
+}
+@keyframes nh-strip-slide {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+/* Hovering (or tabbing to) a photo stops its row so it can be looked at. */
+.nh-strip-row:hover .nh-strip-track,
+.nh-strip-row:focus-within .nh-strip-track {
+  animation-play-state: paused;
+}
+.nh-strip-photo {
+  position: relative;
+  display: block;
+  flex: none;
+  height: 140px;
+  margin-right: 12px;
+  border-radius: 0.75rem;
+  overflow: hidden;
+  background: hsl(var(--muted));
+}
+.nh-strip-photo img {
+  display: block;
+  height: 100%;
+  width: auto;
+  transition: transform 0.3s ease;
+}
+.nh-strip-photo:hover img {
+  transform: scale(1.05);
+}
+/* The event's name, shown over the photo on hover. */
+.nh-strip-caption {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 18px 10px 6px;
+  font-size: 12px;
+  font-weight: 600;
+  color: #fff;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.65), transparent);
+  opacity: 0;
+  transition: opacity 0.2s ease;
+}
+.nh-strip-photo:hover .nh-strip-caption,
+.nh-strip-photo:focus-visible .nh-strip-caption {
+  opacity: 1;
+}
+@media (max-width: 767px) {
+  .nh-strip-photo {
+    height: 96px;
+    margin-right: 8px;
+  }
+  .nh-strip-row {
+    margin-bottom: 8px;
+  }
+}
+/* People who turn off motion get still rows they can scroll sideways. */
+@media (prefers-reduced-motion: reduce) {
+  .nh-strip-track {
+    animation: none;
+  }
+  .nh-strip-row {
+    overflow-x: auto;
+  }
+  .nh-strip-copy {
+    display: none;
+  }
+}
