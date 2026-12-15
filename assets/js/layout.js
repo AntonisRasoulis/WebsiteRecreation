@@ -1195,7 +1195,7 @@ NH.tpl.menus["jobs"] = {
       >
         <div class="flex items-center gap-2 font-semibold text-sm">
           <svg
-            class="lucide lucide-users w-4 h-4"
+            class="lucide lucide-circle-plus w-4 h-4"
             fill="none"
             height="24"
             stroke="currentColor"
@@ -1206,13 +1206,12 @@ NH.tpl.menus["jobs"] = {
             width="24"
             xmlns="http://www.w3.org/2000/svg"
           >
-            <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path>
-            <circle cx="9" cy="7" r="4"></circle>
-            <path d="M22 21v-2a4 4 0 0 0-3-3.87"></path>
-            <path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg
-          >Search Providers
+            <circle cx="12" cy="12" r="10"></circle>
+            <path d="M8 12h8"></path>
+            <path d="M12 8v8"></path></svg
+          >Post Job
         </div>
-        <div class="text-xs text-muted-foreground pl-6">Browse trusted neighbors.</div>
+        <div class="text-xs text-muted-foreground pl-6">Hire a trusted neighbor.</div>
       </div></a
     ><a href="{R}volunteer/index.html"
       ><div
@@ -1391,7 +1390,7 @@ NH.tpl.menus["jobs-mobile"] = {
       tabindex="-1"
     >
       <svg
-        class="lucide lucide-users w-4 h-4 mr-2"
+        class="lucide lucide-circle-plus w-4 h-4 mr-2"
         fill="none"
         height="24"
         stroke="currentColor"
@@ -1402,11 +1401,10 @@ NH.tpl.menus["jobs-mobile"] = {
         width="24"
         xmlns="http://www.w3.org/2000/svg"
       >
-        <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path>
-        <circle cx="9" cy="7" r="4"></circle>
-        <path d="M22 21v-2a4 4 0 0 0-3-3.87"></path>
-        <path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg
-      >Search Providers
+        <circle cx="12" cy="12" r="10"></circle>
+        <path d="M8 12h8"></path>
+        <path d="M12 8v8"></path></svg
+      >Post Job
     </div></a
   >
   <div aria-orientation="horizontal" class="-mx-1 my-1 h-px bg-muted" role="separator"></div>
