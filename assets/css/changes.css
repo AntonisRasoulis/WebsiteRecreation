@@ -114,3 +114,38 @@
     display: none;
   }
 }
+
+/* The slogan in the middle of the photo rows: a soft, see-through panel
+   so the photos keep moving behind it. Clicks pass through to the photos
+   around it, but not the panel itself. */
+.nh-strip-stage {
+  position: relative;
+}
+.nh-strip-slogan {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 2;
+  max-width: calc(100% - 32px);
+  padding: 22px 36px;
+  border-radius: 1.25rem;
+  text-align: center;
+  background: hsl(var(--background) / 0.82);
+  -webkit-backdrop-filter: blur(6px);
+  backdrop-filter: blur(6px);
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.18);
+}
+.nh-strip-slogan p {
+  margin: 0;
+  white-space: nowrap;
+}
+@media (max-width: 767px) {
+  .nh-strip-slogan {
+    padding: 14px 18px;
+  }
+  .nh-strip-slogan p {
+    font-size: 1.6rem;
+    white-space: normal;
+  }
+}
