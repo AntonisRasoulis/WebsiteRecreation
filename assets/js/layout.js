@@ -1239,7 +1239,7 @@ NH.tpl.menus["jobs"] = {
             ></path></svg
           >Volunteer Opportunities
         </div>
-        <div class="text-xs text-muted-foreground pl-6">Find ways to help nearby.</div>
+        <div class="text-xs text-muted-foreground pl-6">Ways to help nearby, with picks for you.</div>
       </div></a
     ><a href="{R}auth/index.html?redirect=%2Fmy-volunteering"
       ><div
@@ -1269,38 +1269,6 @@ NH.tpl.menus["jobs"] = {
           >My Volunteering
         </div>
         <div class="text-xs text-muted-foreground pl-6">Your signups and hours.</div>
-      </div></a
-    ><a href="{R}auth/index.html?redirect=%2Fvolunteer-matches"
-      ><div
-        class="relative select-none rounded-sm px-2 text-sm text-foreground outline-none transition-colors hover:bg-accent/50 focus:bg-accent/50 data-[disabled]:pointer-events-none data-[disabled]:opacity-50 flex flex-col items-start gap-0.5 py-2.5 cursor-pointer"
-        data-orientation="vertical"
-        data-radix-collection-item=""
-        role="menuitem"
-        tabindex="-1"
-      >
-        <div class="flex items-center gap-2 font-semibold text-sm">
-          <svg
-            class="lucide lucide-sparkles w-4 h-4"
-            fill="none"
-            height="24"
-            stroke="currentColor"
-            stroke-linecap="round"
-            stroke-linejoin="round"
-            stroke-width="2"
-            viewbox="0 0 24 24"
-            width="24"
-            xmlns="http://www.w3.org/2000/svg"
-          >
-            <path
-              d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"
-            ></path>
-            <path d="M20 3v4"></path>
-            <path d="M22 5h-4"></path>
-            <path d="M4 17v2"></path>
-            <path d="M5 18H3"></path></svg
-          >My Volunteer Matches
-        </div>
-        <div class="text-xs text-muted-foreground pl-6">Opportunities picked for you.</div>
       </div></a
     ><a href="{R}interno/coming-soon/index.html"
       ><div
@@ -1458,35 +1426,6 @@ NH.tpl.menus["jobs-mobile"] = {
           d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"
         ></path></svg
       >My Volunteering
-    </div></a
-  ><a href="{R}auth/index.html?redirect=%2Fvolunteer-matches"
-    ><div
-      class="relative flex cursor-default select-none items-center rounded-sm px-2 py-1.5 text-sm text-foreground outline-none transition-colors hover:bg-accent/50 focus:bg-accent/50 data-[disabled]:pointer-events-none data-[disabled]:opacity-50"
-      data-orientation="vertical"
-      data-radix-collection-item=""
-      role="menuitem"
-      tabindex="-1"
-    >
-      <svg
-        class="lucide lucide-sparkles w-4 h-4 mr-2"
-        fill="none"
-        height="24"
-        stroke="currentColor"
-        stroke-linecap="round"
-        stroke-linejoin="round"
-        stroke-width="2"
-        viewbox="0 0 24 24"
-        width="24"
-        xmlns="http://www.w3.org/2000/svg"
-      >
-        <path
-          d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"
-        ></path>
-        <path d="M20 3v4"></path>
-        <path d="M22 5h-4"></path>
-        <path d="M4 17v2"></path>
-        <path d="M5 18H3"></path></svg
-      >My Volunteer Matches
     </div></a
   >
 </div>
