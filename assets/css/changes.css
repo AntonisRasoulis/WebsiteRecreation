@@ -174,3 +174,65 @@
   color: hsl(var(--foreground));
   font-weight: 600;
 }
+
+/* Homepage: two small cards under the photo rows saying what NeighbrHub is
+   about (one for teens earning money, one for parents). */
+.nh-about {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  max-width: 980px;
+  margin: 28px auto 0;
+  padding: 0 16px;
+}
+.nh-about-card {
+  display: flex;
+  gap: 14px;
+  padding: 18px 20px;
+  border: 1px solid hsl(var(--border));
+  border-radius: 1rem;
+  background: hsl(var(--card));
+}
+.nh-about-icon {
+  flex: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 0.75rem;
+  background: hsl(var(--primary) / 0.1);
+  color: hsl(var(--primary));
+}
+.nh-about-icon svg {
+  width: 20px;
+  height: 20px;
+}
+.nh-about-title {
+  margin: 0 0 4px;
+  font-size: 1rem;
+  font-weight: 700;
+  color: hsl(var(--foreground));
+}
+.nh-about-card p {
+  margin: 0;
+  font-size: 0.875rem;
+  line-height: 1.5;
+  color: hsl(var(--muted-foreground));
+}
+.nh-about-card a {
+  display: inline-block;
+  margin-top: 8px;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: hsl(var(--primary));
+}
+.nh-about-card a:hover {
+  text-decoration: underline;
+}
+@media (max-width: 767px) {
+  .nh-about {
+    grid-template-columns: 1fr;
+    margin-top: 20px;
+  }
+}
