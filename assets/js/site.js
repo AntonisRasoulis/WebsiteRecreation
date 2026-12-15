@@ -843,7 +843,17 @@
   // Page-only behaviour registers here: NH.pages["search"] = function () {...}
   NH.pages = NH.pages || {};
 
+  // A small label on every page so nobody mistakes the copy for the real site.
+  function addMockupLabel() {
+    var tag = doc.createElement("div");
+    tag.className = "nh-mockup-label";
+    tag.setAttribute("role", "note");
+    tag.textContent = "Design mockup \u2014 not the real NeighbrHub";
+    doc.body.appendChild(tag);
+  }
+
   function start() {
+    addMockupLabel();
     addFloatingButtons();
     showThemeButtons();
     setupCarousels();

@@ -39,3 +39,27 @@ html.nh-scroll-locked,
 html.nh-scroll-locked body {
   overflow: hidden;
 }
+
+/* The "Design mockup" label (site.js): bottom middle, above the phone bar,
+   never in the way of clicks. */
+.nh-mockup-label {
+  position: fixed;
+  left: 50%;
+  bottom: 12px;
+  transform: translateX(-50%);
+  z-index: 9999;
+  pointer-events: none;
+  padding: 4px 12px;
+  border-radius: 999px;
+  background: rgba(20, 20, 30, 0.82);
+  color: #fff;
+  font: 600 12px/1.4 "DM Sans", system-ui, sans-serif;
+  white-space: nowrap;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
+}
+@media (max-width: 767px) {
+  .nh-mockup-label {
+    bottom: calc(96px + env(safe-area-inset-bottom, 0px));
+    font-size: 11px;
+  }
+}
