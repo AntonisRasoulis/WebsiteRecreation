@@ -7,6 +7,122 @@
  */
 
 /* ------------------------------------------------------------------
+ * Colours: purple and yellow like the logo, in place of the orange.
+ * The real site paints everything from these variables, so changing
+ * them here recolours every page. Purple (the logo's backdrop) is the
+ * main colour for buttons and links; gold (the logo's sun) is for
+ * highlights. In dark mode the two swap: gold buttons read better on
+ * a dark background than deep purple ones.
+ * ------------------------------------------------------------------ */
+:root {
+  --background: 270 40% 98%;
+  --foreground: 279 40% 12%;
+  --card: 0 0% 100%;
+  --card-foreground: 279 40% 12%;
+  --popover: 0 0% 100%;
+  --popover-foreground: 279 40% 12%;
+  --primary: 279 75% 32%;
+  --primary-foreground: 0 0% 100%;
+  --primary-glow: 279 60% 58%;
+  --primary-text: 279 75% 32%;
+  --primary-text-hover: 279 90% 22%;
+  --ring: 279 75% 32%;
+  --secondary: 45 95% 88%;
+  --secondary-foreground: 279 40% 15%;
+  --muted: 272 35% 95%;
+  --muted-foreground: 276 15% 35%;
+  --accent: 45 99% 58%;
+  --accent-foreground: 279 60% 14%;
+  --border: 272 30% 89%;
+  --input: 276 12% 55%;
+  --promo-surface: 45 100% 96%;
+  --promo-border: 45 90% 60%;
+  --promo-ink: 279 75% 32%;
+  --tile-brand: 272 45% 93%;
+  --tile-brand-foreground: 279 70% 30%;
+  --tile-neutral: 270 20% 94%;
+  --tile-neutral-foreground: 276 15% 32%;
+  --gradient-warm: linear-gradient(135deg, hsl(279 75% 30%), hsl(276 60% 46%));
+  --gradient-sunset: linear-gradient(180deg, hsl(279 75% 30%), hsl(285 60% 40%));
+  --gradient-subtle: linear-gradient(180deg, hsl(270 40% 98%), hsl(272 30% 94%));
+  --shadow-warm: 0 10px 30px -10px hsl(279 75% 32% / 0.25);
+  --shadow-soft: 0 4px 20px -4px hsl(279 40% 12% / 0.1);
+  --shadow-glow: 0 0 40px hsl(45 99% 55% / 0.35);
+  --chart-1: 279 65% 42%;
+  --chart-3: 45 99% 49%;
+  --tile-sage: 45 95% 91%;
+  --tile-sage-foreground: 279 60% 28%;
+  --sidebar-primary: 279 75% 32%;
+  --sidebar-ring: 279 75% 32%;
+}
+.dark {
+  --background: 276 25% 9%;
+  --foreground: 270 20% 93%;
+  --card: 276 22% 12%;
+  --card-foreground: 270 20% 93%;
+  --popover: 276 22% 12%;
+  --popover-foreground: 270 20% 93%;
+  --primary: 45 99% 55%;
+  --primary-foreground: 279 60% 12%;
+  --primary-glow: 45 90% 62%;
+  --primary-text: 45 99% 60%;
+  --primary-text-hover: 45 99% 72%;
+  --ring: 45 99% 55%;
+  --secondary: 276 20% 17%;
+  --secondary-foreground: 270 20% 90%;
+  --muted: 276 20% 16%;
+  --muted-foreground: 270 12% 70%;
+  --accent: 279 40% 32%;
+  --accent-foreground: 270 20% 95%;
+  --border: 276 18% 23%;
+  --input: 276 12% 42%;
+  --promo-surface: 279 25% 13%;
+  --promo-border: 45 50% 30%;
+  --promo-ink: 45 99% 58%;
+  --tile-brand: 279 30% 18%;
+  --tile-brand-foreground: 45 90% 65%;
+  --tile-neutral: 276 12% 18%;
+  --tile-neutral-foreground: 270 12% 76%;
+  --gradient-warm: linear-gradient(135deg, hsl(45 99% 52%), hsl(40 95% 58%));
+  --gradient-sunset: linear-gradient(180deg, hsl(45 99% 52%), hsl(38 90% 50%));
+  --gradient-subtle: linear-gradient(180deg, hsl(276 22% 12%), hsl(276 20% 16%));
+  --shadow-warm: 0 10px 30px -10px hsl(45 99% 55% / 0.2);
+  --shadow-glow: 0 0 40px hsl(45 90% 62% / 0.18);
+  --chart-1: 45 99% 55%;
+  --sidebar-background: 276 25% 10%;
+  --sidebar-primary: 45 99% 55%;
+  --sidebar-primary-foreground: 279 60% 12%;
+  --sidebar-accent: 276 20% 16%;
+  --sidebar-border: 276 18% 23%;
+  --sidebar-ring: 45 99% 55%;
+  --tile-sage: 279 25% 16%;
+  --tile-sage-foreground: 45 90% 65%;
+}
+
+/* The header's two rows have their own hard-coded sand colours on the
+ * real site: tint them lilac instead (the dark ones are already purple). */
+@media (min-width: 768px) {
+  html:not(.dark) .md\:bg-\[hsl\(35_45\%_96\%\)\] {
+    background-color: hsl(272 45% 97%);
+  }
+}
+.bg-\[hsl\(35_45\%_94\%\)\] {
+  background-color: hsl(272 45% 95%);
+}
+
+/* Highlighted words in headlines over photos: purple is too dark to read
+ * there, so they're the logo's gold. */
+.text-on-media .text-primary {
+  color: hsl(var(--brand-gold));
+}
+
+/* "Ready to Join" box: in dark mode the real site fades it to 10% of the
+ * main colour, which turns gold into brown. Deep purple, like the logo. */
+.dark .bg-primary.dark\:bg-primary\/10 {
+  background-color: hsl(279 70% 18%);
+}
+
+/* ------------------------------------------------------------------
  * Homepage: "NeighbrHub in the Community" (index.html, under the promo
  * banners). Three rows of event photos sliding right to left, each at
  * its own pace. Each row's photos are listed twice and the row moves
